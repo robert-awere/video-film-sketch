@@ -1,0 +1,14 @@
+London, redrawn • 1940–2026
+An original illustrated interpretation of the City of London made for Robert Awere with ChatGPT.
+The 16 featured architectural illustrations were created with OpenAI image generation. They are artistic reconstructions. No archive photographs or demo images are reproduced. Sources for historical claims and limitations of each reconstruction are indexed in studies.py and references.json and presented in the accompanying field notes.
+
+The film uses the Colored-Pencil Science Illustration method from Lemomo's Lemo-Opuscar
+https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/colored-pencil
+The CPU hatching and paper routines in paint.cpp and the magnifier in render.py adapt the demo shader and drawRing logic in demo/main.js. MIT notice supplied in LICENSE. The upstream style documentation is CC BY-NC 4.0. The film uses its own artwork, subject, timeline, sonic material and software implementation.
+
+Typefaces distributed under SIL Open Font License 1.1. Notices in fonts/
+Caveat https://github.com/googlefonts/caveat
+Cormorant Garamond https://github.com/CatharsisFonts/Cormorant
+DM Mono https://github.com/googlefonts/dm-mono
+
+Original 80 bpm chamber composition and procedural pencil, clock and ambient sound effects. No recorded narration. Instruments rendered with FluidSynth and the TimGM6mb SoundFont (Tim Brechbill and David Bolton, GPL-2, see soundfont.txt). SoundFont is a system dependency and is not included.

@@ -1,0 +1,16 @@
+The Chase Of Death..Last of The Yakuza
+Original fictional motion manga for Robert Awere. Created with ChatGPT.
+Story, camera, lettering, edit, music composition and synthesized effects made for this production.
+All 36 original drawings were generated using OpenAI image generation for this film. No demo drawings, recorded voices, existing songs or external film clips appear.
+
+Manga Panels style and printing technique by Lemomo
+https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/manga-panels
+The adapted code in tools/prep.py is from styles/manga-panels/demo/tools/prep.py. The project changes red extraction, luminance, dot math precision and ink stock. Code distributed under MIT, see LICENSE. Style reference documentation in the upstream repository is CC BY-NC 4.0. No upstream demo film is included.
+
+Font programs, SIL Open Font License 1.1. Copyright and licence notices in fonts/
+Oswald Bold https://github.com/googlefonts/OswaldFont
+Barlow Condensed Bold Italic https://github.com/jpt/barlow
+Liberation Serif Bold https://github.com/liberationfonts/liberation-fonts
+Noto Sans CJK JP Bold, subset for sound effects https://github.com/notofonts/noto-cjk
+
+Playback instruments from TimGM6mb by Tim Brechbill and David Bolton (GPL-2, see soundfont.txt). SoundFont is a system dependency, not included. FluidSynth (LGPL 2.1 or later) renders the original note sequence. Tools used include FFmpeg, Pillow, NumPy and SciPy.

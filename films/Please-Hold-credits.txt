@@ -1,0 +1,26 @@
+PLEASE HOLD • 90 seconds • English • Fiction
+
+Original monologue, fictional workplace, camera, textures, movement, props, bitmap display alphabet, sound effects and stereo mix created in code for this production. No archive footage, stock photography, songs, samples or real calls. There is no live actor or actual recovered recording.
+
+Direction reference
+Lemo-Opuscar by Lemomo, Liminal Found Footage
+https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/backrooms/STYLE.md
+The project uses the style and production guides. The renderer, office, timeline and audio are original to this film. No demo assets are included.
+
+Voice
+Kokoro-82M v1.0, hexgrad. Apache License 2.0
+https://huggingface.co/hexgrad/Kokoro-82M
+ONNX Community quantized model via kokoro-q8-shards 1.0.0
+https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX
+Kokoro voice vectors via kokoro-js 1.2.1. Mix of bf_emma 68%, bf_isabella 22%, af_nicole 10%. Misaki-js English GB phonemisation (Apache 2.0). The included takes are rendered speech. They do not contain the neural model or voice vectors.
+https://www.npmjs.com/package/kokoro-js
+https://www.npmjs.com/package/misaki-js
+
+Fonts
+Barlow Condensed, Caveat, DM Mono. SIL Open Font License 1.1. Copyright notices and licence texts accompany the font files in fonts/.
+https://github.com/google/fonts/tree/main/ofl/barlowcondensed
+https://github.com/google/fonts/tree/main/ofl/caveat
+https://github.com/google/fonts/tree/main/ofl/dmmono
+
+Production tools
+OpenGL through ModernGL, Python, NumPy, OpenCV, SciPy, Pillow and FFmpeg. Spoken-word checks used Whisper small locally via faster-whisper. These tools are not bundled.
