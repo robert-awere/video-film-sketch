@@ -1,2 +1,51 @@
-# video-film-sketch
-Short films, visual essays and motion sketches by Robert Awere. Watch each cut, read the creative brief and explore the craft, tools and credits behind it.
+# Video · Film · Sketch
+
+**Robert Awere**  /  Volume 01  /  15–18 December 2026
+
+A red swallow over a flooded city. A voice that keeps working after its owner goes home. A hundred extra days of rent, counted out in porcelain.
+
+**9 titles · 10 cuts · 16 minutes**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
+
+Select a frame for the film notes. The mobile editions run the full length. The links download MP4 files directly from GitHub.
+
+> **Viewing advice** — The chase and both Antwerp cuts contain rapid edits and flashes. The opening film includes fast camera motion and a bright transition.
+
+## After dark
+
+| Frame | Film and downloads |
+| --- | --- |
+| [![Scratchboard long take still from Birds Eye-View Of The New-York Apocalypse](stills/Birds-Eye-View.jpg)](films/Birds-Eye-View.md) | **[01　Birds Eye-View Of The New-York Apocalypse](films/Birds-Eye-View.md)**  <br>2:13 · Scratchboard long take<br><br>A red swallow flies between towers. The water follows it up the avenue.<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Birds-Eye-View-iPhone.mp4) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Birds-Eye-View-1080p.mp4) · [Notes](films/Birds-Eye-View.md) |
+| [![Liminal found footage still from Please Hold](stills/Please-Hold.jpg)](films/Please-Hold.md) | **[02　Please Hold](films/Please-Hold.md)**  <br>1:30 · Liminal found footage<br><br>A woman calls a company after hours. The voice that asks her to wait is her own.<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Please-Hold-iPhone.mp4) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Please-Hold-1080p.mp4) · [Notes](films/Please-Hold.md) |
+| [![Motion manga still from The Chase of Death · Last of the Yakuza](stills/Last-of-the-Yakuza.jpg)](films/Last-of-the-Yakuza.md) | **[03　The Chase of Death · Last of the Yakuza](films/Last-of-the-Yakuza.md)**  <br>1:30 · Motion manga<br><br>Tokyo Bay, 2099. A police driver tears out the link that lets a fugitive steer her car.<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Last-of-the-Yakuza-iPhone.mp4) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Last-of-the-Yakuza-1080p.mp4) · [Notes](films/Last-of-the-Yakuza.md) |
+
+## Cities in motion
+
+| Frame | Film and downloads |
+| --- | --- |
+| [![Coloured pencil still from London, Redrawn](stills/London-Redrawn.jpg)](films/London-Redrawn.md) | **[04　London, Redrawn](films/London-Redrawn.md)**  <br>3:00 · Coloured pencil<br><br>The dome of St Paul’s holds its place while the Square Mile changes around it, from 1940 to 2026.<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/London-Redrawn-iPhone.mp4) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/London-Redrawn-1080p.mp4) · [Notes](films/London-Redrawn.md) |
+| [![City symphony still from Antwerp in a 90s flash · Second cut](stills/Antwerp-V2.jpg)](films/Antwerp-V2.md) | **[05　Antwerp in a 90s flash · Second cut](films/Antwerp-V2.md)**  <br>1:30 · City symphony<br><br>A bicycle wheel, a station clock and a sunset pull Antwerp into the same rhythm.<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Antwerp-V2-iPhone.mp4) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Antwerp-V2-1080p.mp4) · [Notes](films/Antwerp-V2.md) |
+| [![City symphony still from Antwerp in a 90s flash · First cut](stills/Antwerp.jpg)](films/Antwerp.md) | **[06　Antwerp in a 90s flash · First cut](films/Antwerp.md)**  <br>1:30 · City symphony<br><br>Two riverbanks become a pattern of doubles, from the station roof to the tunnel under the Schelde.<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Antwerp-iPhone.mp4) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Antwerp-1080p.mp4) · [Notes](films/Antwerp.md) |
+
+## Numbers you can see
+
+| Frame | Film and downloads |
+| --- | --- |
+| [![Data physicalisation still from Paid in Days · Where Rent Eats an Extra 100 Days a Year](stills/Paid-in-Days.jpg)](films/Paid-in-Days.md) | **[07　Paid in Days · Where Rent Eats an Extra 100 Days a Year](films/Paid-in-Days.md)**  <br>1:00 · Data physicalisation<br><br>Two calendars start together. One stops in March. The other keeps going until July.<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Paid-in-Days-iPhone.mp4) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Paid-in-Days-1080p.mp4) · [Notes](films/Paid-in-Days.md) |
+| [![Animated cartogram still from The Smaller Giant · The Human Atlas](stills/The-Smaller-Giant.jpg)](films/The-Smaller-Giant.md) | **[08　The Smaller Giant · The Human Atlas](films/The-Smaller-Giant.md)**  <br>1:00 · Animated cartogram<br><br>China gained 740 million people in 65 years. Why did its shape on the map shrink?<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/The-Smaller-Giant-iPhone.mp4) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/The-Smaller-Giant-1080p.mp4) · [Notes](films/The-Smaller-Giant.md) |
+
+## Short lessons
+
+| Frame | Film and downloads |
+| --- | --- |
+| [![Science explainer still from How (and Why) Eclipses Occur](stills/Eclipses.jpg)](films/Eclipses.md) | **[09　How (and Why) Eclipses Occur](films/Eclipses.md)**  <br>1:17 · Science explainer<br><br>Why does the Moon pass between us and the Sun so often, yet so rarely cast a shadow on us?<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Eclipses-iPhone.mp4) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Eclipses-1080p.mp4) · [Notes](films/Eclipses.md) |
+| [![Code explainer still from How to Get the Best Out of GPT-6.3 Astra in ChatGPT](stills/Astra.jpg)](films/Astra.md) | **[10　How to Get the Best Out of GPT-6.3 Astra in ChatGPT](films/Astra.md)**  <br>1:30 · Code explainer<br><br>A rubber duck costs $100. One coupon and a shipping charge later, the checkout is two dollars short.<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Astra-Preview.mp4) · [4K](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Astra-4K.mp4) · [Notes](films/Astra.md) |
+
+## About this edition
+
+The running time counts each cut once. The [seven-second checkout exercise](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Astra-checkout.mp4) is a bonus. Compare the [first](films/Antwerp.md) and [second](films/Antwerp-V2.md) Antwerp cuts to see how the same city changes with the edit.
+
+Robert Awere commissioned and directed these projects with AI-assisted production by OpenAI ChatGPT and Codex. Individual makers, photographers, archives, data providers, type designers and software authors are listed in the [credits](CREDITS.md). Third-party materials retain their own terms.
+
+The repository holds the illustrated catalogue, production notes and English text tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. GitHub’s automatic source archives contain the repository files only.
+
+[Technical inventory](catalogue.json) · [SHA-256 checksums](SHA256SUMS.txt) · [Download and verification guide](VERIFY.md)

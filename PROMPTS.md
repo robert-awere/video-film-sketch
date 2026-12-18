@@ -1,0 +1,106 @@
+# Prompts and production methods
+
+[Programme](README.md) · [Credits](CREDITS.md)
+
+Robert Awere commissioned the films below. Original prompts preserve his wording, including spelling. An excerpt contains only the recovered part. Reconstructed briefs summarise the recorded direction in new words. The production methods are documented separately from what the brief requested.
+
+## 01 · [Birds Eye-View Of The New-York Apocalypse](films/Birds-Eye-View.md)
+
+**Original prompt · line breaks normalised**
+
+> /magnus-opus DELUSIONAL
+> 
+> Using the scratchboard-long-take edit style from the repo github.com/lemomo-ai/lemo-opuscar create a 133 second visual-masterpiece, titled ‘Birds Eye-View Of The New-York Apocalypse”.
+> That will still be relevant 25yrs from now.
+
+[Scratchboard Long Take](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/printed-long-take/STYLE.md) by Lemomo. The brief also names “/magnus-opus DELUSIONAL”. The production used a custom C++ software renderer, engraved plates, Python and FFmpeg.
+
+## 02 · [Please Hold](films/Please-Hold.md)
+
+**Original prompt excerpt**
+
+> Using https://github.com/lemomo-ai/lemo-opuscar specifically, liminal found footage
+> 
+> Act as an auteur neo-noir film director, existential poet, social satirist, cultural critic, expressionist cinematographer, visual semiotician, intellectual montage editor and psychoacoustic sound designer.
+
+[Liminal Found Footage](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/backrooms/STYLE.md) by Lemomo. Python, ModernGL, OpenCV and custom shaders built the office, camera and tape image.
+
+The rest of the brief called for a 90-second dark poetic monologue, with social criticism carried by visual metaphor and subtext.
+
+## 03 · [The Chase of Death · Last of the Yakuza](films/Last-of-the-Yakuza.md)
+
+**Reconstructed brief**
+
+> Use Lemo-Opuscar’s Manga Panels style for a 90-second HD chase between a police car and a formidable enemy. Give it a Hollywood pace, daring shortcuts and extreme camera angles. Keep the cyber-noir world monochrome except for red signals, sirens and faint glows. Title it “The Chase Of Death..Last of The Yakuza”.
+
+[Manga Panels](https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/manga-panels) by Lemomo. The production adapted the demo’s print treatment and built the panel camera with Python and C++.
+
+## 04 · [London, Redrawn](films/London-Redrawn.md)
+
+**Reconstructed brief**
+
+> Create a three-minute coloured-pencil time-lapse of London emerging from the war-torn 1940s to the present. Show time advancing on a watch. Make the drawings detailed enough for an audience of architectural historians and place accuracy first.
+
+[Colored-Pencil Science Illustration](https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/colored-pencil) by Lemomo. Custom hatching and a moving lens adapt the demo’s rendering methods.
+
+## 05 · [Antwerp in a 90s flash · Second cut](films/Antwerp-V2.md)
+
+**Original revision prompt**
+
+> pre-mortem this video, find out why it fails then fix it and deliver an improved v2
+
+[City Symphony](https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/city-symphony) by Lemomo. Python and C++ combine archival film, photographs and contemporary footage.
+
+The [first cut](films/Antwerp.md) supplied the original city portrait. The second version introduced more street movement and a new arrangement.
+
+## 06 · [Antwerp in a 90s flash · First cut](films/Antwerp.md)
+
+**Reconstructed brief**
+
+> Make a 90-second City Symphony of Antwerp by day and night. Cut quickly between buildings, paths, churches, parks, public spaces and the Schelde. Use split screens, colour and black and white. Source real photographs and archive film. Keep the edit surprising.
+
+[City Symphony](https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/city-symphony) by Lemomo. Split screens, optical repetition, film grading and rhythm drive the edit.
+
+## 07 · [Paid in Days · Where Rent Eats an Extra 100 Days a Year](films/Paid-in-Days.md)
+
+**Original commissioning prompt**
+
+> ok lets go with 'Paid in Days'. I greenlight a 60second PoC of 'Where Rent Eats an Extra 100 Days a Year'. You have total creative direction..im expecting something exceptional even at this stage. Over to you.
+
+[Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) by Lemomo informed the data physicalisation and storytelling. Original geometry, miniature river views, lighting and animation.
+
+## 08 · [The Smaller Giant · The Human Atlas](films/The-Smaller-Giant.md)
+
+**Original commissioning prompt**
+
+> ok i greenlight a 60second poc. you have total creative direction..im expecting something exceptional even at this stage and it must be difficult to surpass by even the most poweful agents..over to you
+
+Custom Python cartogram solver, C++ globe lighting and procedural sound. The production records identify no named skill.
+
+The preceding brief explored a population cartogram. The film chose China’s changing share of world population as its question.
+
+## 09 · [How (and Why) Eclipses Occur](films/Eclipses.md)
+
+**Original commissioning prompt**
+
+> Using the skill github.com/Aaryan1524/Visualize and visualize by way of a short explainer video ‘How (and Why) Eclipses Occur”
+
+[Visualize Studio 4.0.0](https://github.com/Aaryan1524/Visualize) by Aaryan, with custom animation and Three.js planet textures.
+
+## 10 · [How to Get the Best Out of GPT-6.3 Astra in ChatGPT](films/Astra.md)
+
+**Reconstructed brief**
+
+> Use doorlessai/explainer-video to make a high-intensity 90-second 4K explainer on getting the best out of ChatGPT 6.3 Astra. Take pacing inspiration from Fireship and keep it snappy for a large audience.
+
+[Explainer Video](https://github.com/doorlessai/explainer-video) by Doorless AI, revision 94d8889. Custom Canvas scenes draw on Percussion Type Stomp.
+
+## Checkout exercise
+
+These two prompts appear in the Astra demonstration kit. The first uses [the short checkout clip](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Astra-checkout.mp4). The second uses the example code from the original kit.
+
+> Watch the checkout clip with sound. Identify the action that changes the total, give the approximate timestamp and report the amounts before and after. Separate direct observations from possible explanations. What one missing business rule would determine whether the total is correct?
+
+> The coupon takes 20% off the $100 duck. Shipping stays at $10. The variable keep is the fraction of the item price that the customer pays. Show the smallest code change that fixes the total. Keep the existing function signature. Write a regression test that fails on the original code and passes with the fix. Try free shipping too. Report expected and actual amounts for both versions. If you cannot run the tests, say so and give me the exact commands.
+
+> I want [outcome]. Use [file, clip or example] as evidence. Separate observations from assumptions. Follow [specific rule]. Check the result using [case that would expose a mistake]. Report what you tested, what happened, and anything you could not verify.

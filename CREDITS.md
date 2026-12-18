@@ -1,0 +1,69 @@
+# Credits and sources
+
+[Programme](README.md) · [Creative briefs](PROMPTS.md) · [Film notes](films/)
+
+**Robert Awere** commissioned the work, set the creative briefs and directed the revisions. **OpenAI ChatGPT and Codex** assisted with writing, visual development, programming, animation, editing, audio and verification. The stills in this catalogue come directly from the films. Each film’s production records identify the following contributions.
+
+## Antwerp
+
+Both cuts of *Antwerp in a 90s flash* use the work of photographers, filmmakers and archives. Keep the matching time-coded credit sheet with each cut. It names each contributor, links the item and its terms, and records the edit treatments. The MP4 comments also carry credits.
+
+| Cut | Picture sources | Score | Attribution |
+| --- | --- | --- | --- |
+| [First cut](films/Antwerp.md) | 94 stills and 6 films | *Two Banks* | [100 source records](films/Antwerp-credits.txt) |
+| [Second cut](films/Antwerp-V2.md) | 71 stills and 15 films | *Two Banks, Second Movement* | [86 source records](films/Antwerp-V2-credits.txt) |
+
+The two lists overlap. They include Alexandre Promio’s [1897 port views](https://archive.org/details/the-port-of-antwerp-in-1897) for Lumière, the Association frères Lumière / BCPA, the United States Army and contributors to Wikimedia Commons, Flickr and Internet Archive. The second cut also uses Pexels contributors including Mihman Duğanlı and Marc Van den Broeck. Source audio was replaced. Images were cropped, graded, retimed, mirrored, textured and combined in split screens.
+
+The closing words come from Ouida’s [A Dog of Flanders](https://www.gutenberg.org/ebooks/7766). The City Symphony method is by Lemomo. Type includes Michroma and, for the second cut, Barlow Condensed. See the shared production tools below for instrument and software credits.
+
+## Birds Eye-View
+
+[Scratchboard Long Take](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/printed-long-take/STYLE.md) by Lemomo informed the continuous viewpoint. Original engraved artwork, renderer, score *One red throat* and synthesised environmental sound. Bodoni Moda Bold by the Bodoni Moda project contributors. The brief requested “/magnus-opus DELUSIONAL”. The similarly named [Magnum Opus](https://github.com/robert-awere/my-claude-skills) is Robert Awere’s creative framework. The film record confirms the scratchboard method.
+
+## Please Hold
+
+The [Liminal Found Footage](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/backrooms/STYLE.md) guide by Lemomo informed a fictional camcorder recording. Original monologue and room sound. No live actor or real phone call. The voice blends three Kokoro voices, with software from hexgrad, ONNX Community, kokoro-js and Misaki. [Voice settings, type and software](films/Please-Hold-credits.txt).
+
+## Last of the Yakuza
+
+OpenAI image generation produced 36 original drawings. The print treatment adapts Lemomo’s Manga Panels demo. The score and effects were made for the film. [Typography, instruments, printing changes and upstream code](films/Last-of-the-Yakuza-credits.txt).
+
+## London, Redrawn
+
+The 16 pencil studies were created with OpenAI image generation. Historical references include St Paul’s Cathedral, Historic England, London Museum, the Barbican, the City of London, Arup, RSHP, PLP Architecture and Foster + Partners. [Evidence and limitations for each drawing](films/London-studies.md) · [Pencil technique, type, chamber music and instruments](films/London-Redrawn-credits.txt).
+
+## Paid in Days
+
+Data from the UK Office for National Statistics, [Private rental affordability, financial year ending 2025](https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/privaterentalaffordabilityengland/2025). Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+
+Mean private rent divided by median gross household income for private renters gives 22.9% in North East England and 50.3% in London. Multiplying each share by 365 gives 84 and 184 days after rounding. The final income rise is hypothetical. The two miniature skylines are imagined regional portraits.
+
+Lemomo’s Data Physicalization and Data Storytelling entries informed the approach. Original music and sound design for *One Hundred*. Type by the Fraunces, DM Sans and DM Mono projects.
+
+## The Smaller Giant
+
+Population data from the World Bank, [World Development Indicators, SP.POP.TOTL](https://data.worldbank.org/indicator/SP.POP.TOTL), via [datasets/population](https://github.com/datasets/population/blob/main/data/population.csv). [Working data and calculations](films/China-and-world.csv) cover 1960–2025. Map geometry from [Natural Earth](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/), with an Equal Earth starting projection. The animation uses 169 matched regions and fixed boundaries. The share calculation uses the published world total.
+
+Original score *Parallax* and procedural effects. The production package credits Lora, Barlow Condensed, DM Sans, DM Mono, Space Grotesk, Bebas Neue and Bodoni Moda.
+
+## Eclipses
+
+[Visualize Studio](https://github.com/Aaryan1524/Visualize) by Aaryan. Original music and synthetic narration by [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), voice af_heart.
+
+- NASA Science, [Eclipses and the Moon](https://science.nasa.gov/moon/eclipses/).
+- NASA Goddard, [the Moon’s orbit](https://eclipse.gsfc.nasa.gov/SEhelp/moonorbit.html) and [Danjon scale](https://eclipse.gsfc.nasa.gov/OH/OHres/Danjon.html).
+- NASA Scientific Visualization Studio, [CGI Moon Kit](https://svs.gsfc.nasa.gov/4720/). Lunar imagery from LRO and LROC, NASA/GSFC/Arizona State University.
+- Three.js planet examples, [Earth](https://threejs.org/examples/textures/planets/earth_atmos_2048.jpg) and [clouds](https://threejs.org/examples/textures/planets/earth_clouds_1024.png).
+
+## Astra
+
+[Doorless AI’s Explainer Video](https://github.com/doorlessai/explainer-video) supplied the scene engine, transitions, Foley, captions exporter and layout checks. Fireship’s [Git Explained in 100 Seconds](https://www.youtube.com/watch?v=hwP7WQkmECE) and [JavaScript in 100 Seconds](https://www.youtube.com/watch?v=DHjqpvDnNGE) informed the pacing. Original Canvas art, a local Kokoro voice and an original electronic score accompany a scripted checkout demonstration. The model picker is illustrated.
+
+## Shared production tools and rights
+
+[Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) was created by Lemomo, with copyright held by SecondFirst Pty Ltd trading as LemoLab. The production records credit its style guides and, for the manga, London and Antwerp films, adapted demo techniques or code. [Upstream terms](https://github.com/lemomo-ai/lemo-opuscar/blob/main/LICENSE) distinguish documentation, software and media.
+
+FluidSynth and the TimGM6mb SoundFont by Tim Brechbill and David Bolton supplied instrumental playback for Birds Eye-View, both Antwerp cuts, London and the chase. FFmpeg handled media encoding. Credits for fonts and software refer to the tools used in production. Font programs, voice models, sound banks and raw stock collections are outside this edition.
+
+This archive provides public viewing and attribution. No blanket reuse licence is offered. Individual source licences and public-domain designations remain attached to their respective materials. Please consult the linked records before reusing a clip, image or soundtrack. A credit does not imply endorsement.
