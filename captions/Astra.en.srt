@@ -1,0 +1,164 @@
+1
+00:00:00,150 --> 00:00:02,351
+This rubber duck costs $100.
+
+2
+00:00:02,398 --> 00:00:04,099
+Yes, it's a stupid purchase.
+
+3
+00:00:04,275 --> 00:00:08,345
+But I expected to pay $90.
+Why does checkout say $88?
+
+4
+00:00:08,392 --> 00:00:09,962
+Two dollars just vanished.
+
+5
+00:00:10,054 --> 00:00:13,458
+Let's get them back
+with GPT-6.3 Astra.
+
+6
+00:00:13,508 --> 00:00:16,133
+In ChatGPT, open the model picker.
+
+7
+00:00:16,180 --> 00:00:18,040
+If you see a Work tab, start there.
+
+8
+00:00:18,087 --> 00:00:20,302
+Select Astra, and check the version.
+
+9
+00:00:20,408 --> 00:00:21,994
+For a quick rewrite, try Light.
+
+10
+00:00:22,041 --> 00:00:26,041
+For a bug with multiple moving parts,
+I'd give it more time to think.
+
+11
+00:00:26,189 --> 00:00:28,315
+Now, you could type,
+"Fix my checkout."
+
+12
+00:00:28,547 --> 00:00:32,419
+Congratulations. You've opened
+a support ticket against yourself.
+
+13
+00:00:32,749 --> 00:00:34,136
+Instead, record the bug.
+
+14
+00:00:34,183 --> 00:00:36,236
+Astra can follow video and sound.
+
+15
+00:00:36,286 --> 00:00:38,654
+Watch what happens
+when I apply this coupon.
+
+16
+00:00:38,704 --> 00:00:40,898
+100 bucks. Ten for shipping.
+
+17
+00:00:40,945 --> 00:00:43,314
+20% off, and suddenly, $88.
+
+18
+00:00:43,547 --> 00:00:44,899
+Upload that clip and ask,
+
+19
+00:00:44,946 --> 00:00:46,852
+"At what point does the total change?
+
+20
+00:00:46,899 --> 00:00:49,239
+Separate what you can see
+from what you're guessing."
+
+21
+00:00:49,444 --> 00:00:50,616
+Here's the catch.
+
+22
+00:00:50,667 --> 00:00:52,583
+$88 is perfectly good math.
+
+23
+00:00:52,630 --> 00:00:54,909
+It's 20% off the entire order.
+
+24
+00:00:54,956 --> 00:00:57,009
+We never said what the coupon covers.
+
+25
+00:00:57,056 --> 00:00:58,722
+So give Astra the missing rule.
+
+26
+00:00:58,769 --> 00:01:01,428
+"Discount the duck.
+Shipping stays full price."
+
+27
+00:01:01,590 --> 00:01:03,227
+Now attach the checkout code.
+
+28
+00:01:03,274 --> 00:01:05,898
+"Find the smallest fix.
+Show me the change.
+
+29
+00:01:05,945 --> 00:01:08,723
+Run a test that fails before
+and passes after."
+
+30
+00:01:08,788 --> 00:01:10,345
+See those parentheses?
+
+31
+00:01:10,392 --> 00:01:12,214
+Move shipping outside the discount.
+
+32
+00:01:12,261 --> 00:01:14,367
+80 plus 10 is 90 dollars.
+
+33
+00:01:14,431 --> 00:01:15,866
+Now try free shipping.
+
+34
+00:01:15,913 --> 00:01:19,236
+Both versions pass. That test alone
+would've missed the bug.
+
+35
+00:01:19,283 --> 00:01:23,236
+If Astra can't run your test, ask for
+the command and run it yourself.
+
+36
+00:01:23,371 --> 00:01:27,334
+So next time, give it the evidence,
+the rule, and a test that can fail.
+
+37
+00:01:27,763 --> 00:01:29,200
+And maybe get a cheaper duck.
+
+38
+00:01:29,230 --> 00:01:29,970
+[Rubber duck squeaks]
