@@ -60,6 +60,12 @@ Original score *Parallax* and procedural effects. The production package credits
 
 [Doorless AI’s Explainer Video](https://github.com/doorlessai/explainer-video) supplied the scene engine, transitions, Foley, captions exporter and layout checks. Fireship’s [Git Explained in 100 Seconds](https://www.youtube.com/watch?v=hwP7WQkmECE) and [JavaScript in 100 Seconds](https://www.youtube.com/watch?v=DHjqpvDnNGE) informed the pacing. Original Canvas art, a local Kokoro voice and an original electronic score accompany a scripted checkout demonstration. The model picker is illustrated.
 
+## The Other End of the Rope
+
+Robert Awere commissioned the film and specified the historical period, map coordinates, length and editing style. OpenAI ChatGPT and Codex produced the script, virtual relief, projection, edit, score and verification. The narration uses a synthetic Kokoro voice. The editing reference was [Lemo-Opuscar’s Projection-Mapped Model guide](https://github.com/lemomo-ai/lemo-opuscar/blob/439b98af08b04400f8fd8a8dd19cd773c0c96532/styles/white-model/STYLE.md).
+
+The film adapts USGS and NASA relief via Mapzen, ESA WorldCover 2021, Natural Earth, GeoNames and the European Commission Joint Research Centre’s Global Human Settlement Layer. [Detailed attribution, licences and historical sources](films/UAE-1949-2026-facts.md).
+
 ## Shared production tools and rights
 
 [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) was created by Lemomo, with copyright held by SecondFirst Pty Ltd trading as LemoLab. The production records credit its style guides and, for the manga, London and Antwerp films, adapted demo techniques or code. [Upstream terms](https://github.com/lemomo-ai/lemo-opuscar/blob/main/LICENSE) distinguish documentation, software and media.

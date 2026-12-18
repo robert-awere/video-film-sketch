@@ -95,6 +95,16 @@ The preceding brief explored a population cartogram. The film chose China’s ch
 
 [Explainer Video](https://github.com/doorlessai/explainer-video) by Doorless AI, revision 94d8889. Custom Canvas scenes draw on Percussion Type Stomp.
 
+## 11 · [The Other End of the Rope · UAE 1949–2026](films/UAE-1949-2026.md)
+
+**Original prompt**
+
+> /magnum-opus immortal
+> Create a 200second video of the evolution of the UAE from 1949-2026, 4k hd, geographically accurate, show map-coordinates and an engaging yet reflective narration
+> Using all the resources available to you, use Projection-mapped-model editing style
+
+**Production method** · Magnum Opus in Immortal mode, with the Lemo-Opuscar Projection-Mapped Model style guide. An original C++ renderer draws the country relief and a grid of average city heights. Light carries the historical changes. The preservation package contains data, source, sound, font licences and a recovery test.
+
 ## Checkout exercise
 
 These two prompts appear in the Astra demonstration kit. The first uses [the short checkout clip](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Astra-checkout.mp4). The second uses the example code from the original kit.

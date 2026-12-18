@@ -4,7 +4,7 @@
 
 A red swallow over a flooded city. A voice that keeps working after its owner goes home. A hundred extra days of rent, counted out in porcelain.
 
-**9 titles · 10 cuts · 16 minutes**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
+**10 titles · 11 cuts · 19 minutes 20 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
 
 Select a frame for the film notes. The mobile editions run the full length. The links download MP4 files directly from GitHub.
 
@@ -40,12 +40,18 @@ Select a frame for the film notes. The mobile editions run the full length. The 
 | [![Science explainer still from How (and Why) Eclipses Occur](stills/Eclipses.jpg)](films/Eclipses.md) | **[09　How (and Why) Eclipses Occur](films/Eclipses.md)**  <br>1:17 · Science explainer<br><br>Why does the Moon pass between us and the Sun so often, yet so rarely cast a shadow on us?<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Eclipses-iPhone.mp4) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Eclipses-1080p.mp4) · [Notes](films/Eclipses.md) |
 | [![Code explainer still from How to Get the Best Out of GPT-6.3 Astra in ChatGPT](stills/Astra.jpg)](films/Astra.md) | **[10　How to Get the Best Out of GPT-6.3 Astra in ChatGPT](films/Astra.md)**  <br>1:30 · Code explainer<br><br>A rubber duck costs $100. One coupon and a shipping charge later, the checkout is two dollars short.<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Astra-Preview.mp4) · [4K](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Astra-4K.mp4) · [Notes](films/Astra.md) |
 
+## A country in light
+
+| Frame | Film and downloads |
+| --- | --- |
+| [![Seven emirate capitals in light](stills/UAE-1949-2026.jpg)](films/UAE-1949-2026.md) | **[11　The Other End of the Rope · UAE 1949–2026](films/UAE-1949-2026.md)**  <br>3:20 · Projection-Mapped Model<br><br>A pearl diver tugs a line. Seventy-seven years later, the film returns to the man holding the other end.<br><br>[Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.1.0/UAE-1949-2026-Mobile.mp4) · [4K](https://github.com/robert-awere/video-film-sketch/releases/download/v1.1.0/UAE-1949-2026-4K.mp4) · [Notes](films/UAE-1949-2026.md) · [Archive](https://github.com/robert-awere/video-film-sketch/releases/download/v1.1.0/UAE-1949-2026-Archive.zip) |
+
 ## About this edition
 
 The running time counts each cut once. The [seven-second checkout exercise](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Astra-checkout.mp4) is a bonus. Compare the [first](films/Antwerp.md) and [second](films/Antwerp-V2.md) Antwerp cuts to see how the same city changes with the edit.
 
 Robert Awere commissioned and directed these projects with AI-assisted production by OpenAI ChatGPT and Codex. Individual makers, photographers, archives, data providers, type designers and software authors are listed in the [credits](CREDITS.md). Third-party materials retain their own terms.
 
-The repository holds the illustrated catalogue, production notes and English text tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. GitHub’s automatic source archives contain the repository files only.
+The repository holds the illustrated catalogue, production notes and English text tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. GitHub’s automatic source archives contain the repository files only.
 
 [Technical inventory](catalogue.json) · [SHA-256 checksums](SHA256SUMS.txt) · [Download and verification guide](VERIFY.md)
