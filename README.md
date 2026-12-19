@@ -10,6 +10,12 @@ Select a frame for the film notes. The mobile editions run the full length. The 
 
 > **Viewing advice** — The chase and both Antwerp cuts contain rapid edits and flashes. The opening film includes fast camera motion and a bright transition.
 
+## The Last Cinema on the Internet
+
+[![A mosaic of four films lights the screen above rows of red seats](Last-Cinema.jpg)](https://www.robertawere.com/films/#trailer)
+
+**[Watch the launch trailer](https://www.robertawere.com/films/#trailer)** · 45 seconds · [Mobile](https://github.com/robert-awere/video-film-sketch/releases/download/v1.2.0/Last-Cinema-B-Mobile.mp4) · [4K](https://github.com/robert-awere/video-film-sketch/releases/download/v1.2.0/Last-Cinema-B-4K.mp4) · [Film notes](CREDITS.md#the-last-cinema-on-the-internet)
+
 ## After dark
 
 | Frame | Film and downloads |
@@ -52,6 +58,6 @@ The running time counts each cut once. The [seven-second checkout exercise](http
 
 Robert Awere commissioned and directed these projects with AI-assisted production by OpenAI ChatGPT and Codex. Individual makers, photographers, archives, data providers, type designers and software authors are listed in the [credits](CREDITS.md). Third-party materials retain their own terms.
 
-The repository holds the illustrated catalogue, production notes and English text tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. GitHub’s automatic source archives contain the repository files only.
+The repository holds the illustrated catalogue, production notes and English text tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. [Release v1.2.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) adds the launch trailer in two sizes. Its running time is separate from the programme. GitHub’s automatic source archives contain the repository files only.
 
 [Technical inventory](catalogue.json) · [SHA-256 checksums](SHA256SUMS.txt) · [Download and verification guide](VERIFY.md)

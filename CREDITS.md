@@ -4,6 +4,19 @@
 
 **Robert Awere** commissioned the work, set the creative briefs and directed the revisions. **OpenAI ChatGPT and Codex** assisted with writing, visual development, programming, animation, editing, audio and verification. The stills in this catalogue come directly from the films. Each film’s production records identify the following contributions.
 
+## The Last Cinema on the Internet
+
+[AWERE PICTURES launch trailer](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) · Creative direction by Robert Awere · 45 seconds · Stereo · English captions
+
+A projector starts above the books in Robert Awere’s Tyne Room. Four films share one screen until a red swallow leaves the picture.
+
+- 00:13 · [London, Redrawn](films/London-Redrawn.md)
+- 00:17 · [The Chase of Death · Last of the Yakuza](films/Last-of-the-Yakuza.md)
+- 00:21 · [Please Hold](films/Please-Hold.md)
+- 00:25 · [Birds Eye-View Of The New-York Apocalypse](films/Birds-Eye-View.md)
+
+The film combines the working website with a modelled projector, a 3D auditorium and a mosaic of miniature frames. Production used [Brag](https://github.com/latent-spaces/brag), Magnum Opus, Blender, OpenGL, Bodoni Moda and DM Sans. Original score and sound design with FluidSynth and TimGM6mb. The synthetic narration uses Robert’s own voice with [ZipVoice](https://github.com/k2-fsa/ZipVoice), [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) and [Vocos](https://github.com/gemelo-ai/vocos). The 4K master includes mixed-resolution footage.
+
 ## Antwerp
 
 Both cuts of *Antwerp in a 90s flash* use the work of photographers, filmmakers and archives. Keep the matching time-coded credit sheet with each cut. It names each contributor, links the item and its terms, and records the edit treatments. The MP4 comments also carry credits.

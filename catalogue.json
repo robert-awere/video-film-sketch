@@ -1,5 +1,5 @@
 {
-  "edition": "v1.1.0",
+  "edition": "v1.2.0",
   "films": [
     {
       "title": "Birds Eye-View Of The New-York Apocalypse",
@@ -424,6 +424,34 @@
       "audio": "aac",
       "channels": 2,
       "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.1.0/UAE-1949-2026-Mobile.mp4"
+    },
+    {
+      "filename": "Last-Cinema-B-4K.mp4",
+      "bytes": 268430324,
+      "sha256": "c6e9f10be3ece4ff095c162f171a27e461a41c4aa8989a89ad4e0e44e9c9afe9",
+      "seconds": 45,
+      "width": 3840,
+      "height": 2160,
+      "fps": 24,
+      "frames": 1080,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.2.0/Last-Cinema-B-4K.mp4"
+    },
+    {
+      "filename": "Last-Cinema-B-Mobile.mp4",
+      "bytes": 24545304,
+      "sha256": "d7516212b2490599d4b199768cb6adda0464e688031cae6bd1e93f568ecf8e9e",
+      "seconds": 45,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "frames": 1080,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.2.0/Last-Cinema-B-Mobile.mp4"
     }
   ],
   "supplements": [
@@ -439,5 +467,14 @@
       "sha256": "2e764bf8849e13889a8643f011273b1a1f1dcd64c8caaeab73ad260ba445c9dc",
       "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.1.0/UAE-English.srt"
     }
-  ]
+  ],
+  "trailer": {
+    "title": "The Last Cinema on the Internet",
+    "method": "Launch trailer",
+    "notes": "CREDITS.md#the-last-cinema-on-the-internet",
+    "files": [
+      "Last-Cinema-B-4K.mp4",
+      "Last-Cinema-B-Mobile.mp4"
+    ]
+  }
 }
