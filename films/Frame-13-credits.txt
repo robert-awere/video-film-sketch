@@ -1,0 +1,37 @@
+FRAME 13    /    AWERE PICTURES
+An imagined continuation of Sallie Gardner’s gallop.
+A Robert Awere production • AWERE PICTURES
+Original animation, edit and score “Elevens” created for Robert Awere with OpenAI Codex.
+
+Photographs
+Eadweard Muybridge, The Horse in Motion, 1878. Public domain.
+Library of Congress, Prints & Photographs Division, ppmsca.06607
+https://www.loc.gov/item/97502309/
+Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg
+The scans were cropped, registered and cut into masks. The rider disappears in the imagined sequence. The thirteenth image is fiction.
+
+Editing studies
+Adapted from Lemo-Opuscar by Lemomo / LemoLab, © 2026 SecondFirst Pty Ltd.
+https://github.com/lemomo-ai/lemo-opuscar
+Style documentation • CC BY-NC 4.0 • https://creativecommons.org/licenses/by-nc/4.0/
+Six style guides reinterpreted for a 16:9 widescreen film at 24 fps with original animation and music.
+
+Contemporary motion photography
+Pexels License • https://www.pexels.com/license/
+Taryn Elliott   https://www.pexels.com/video/close-up-footage-of-a-horse-eye-5206798/
+Mehmet Turgut Kirkgoz   https://www.pexels.com/video/a-herd-of-horses-running-through-a-dusty-field-18051870/
+Mehmet Turgut Kirkgoz   https://www.pexels.com/video/a-herd-of-horses-running-through-the-dirt-18114813/
+Emre Kekilli   https://www.pexels.com/video/a-group-of-horses-are-running-in-the-desert-20142860/
+Zeynep Sude Emek   https://www.pexels.com/video/a-group-of-horses-running-in-the-desert-at-sunset-27979821/
+Alex Moliski   https://www.pexels.com/video/aerial-view-of-misty-pine-forest-at-sunrise-28903386/
+Taryn Elliott   https://www.pexels.com/video/waves-crashing-on-a-rocky-shore-7046541/
+CityXcape   https://www.pexels.com/video/aerial-view-of-new-york-city-at-night-5727833/
+Joshua Woroniecki   https://www.pexels.com/video/chestnut-brown-horse-close-up-face-portrait-19877526/
+Max Parada Valdivia   https://www.pexels.com/video/aerial-view-of-a-misty-forest-14386849/
+
+Typography
+Bebas Neue, Barlow Condensed, DM Mono. SIL Open Font License 1.1.
+
+Sound
+Original composition and synthesized effects. Instrument playback via FluidSynth and TimGM6mb (Tim Brechbill and David Bolton).
