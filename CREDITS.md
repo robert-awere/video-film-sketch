@@ -1,5 +1,11 @@
 # Credits and sources
 
+## Seven Milliseconds
+
+[Film notes and scientific sources](films/Seven-Milliseconds.md) · [720p viewing copy](<https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/c44d4376-d2dd-412d-9000-02adcce1548f.mp4>) · [English, French and Dutch captions](films/)
+
+A Robert Awere production. The film uses the LIGO Open Science Center's released GW150914 Hanford and Livingston strain data. The detector traces are measured data; orbital imagery, oscilloscope animation and explanatory visualisations are artistic reconstructions. The narration is an authorised synthetic performance based on Robert Awere's voice. Original score, animation, editing and sound design by the AWERE PICTURES production.
+
 [Programme](README.md) · [Creative briefs](PROMPTS.md) · [Film notes](films/)
 
 **Robert Awere** commissioned the work, set the creative briefs and directed the revisions. **OpenAI ChatGPT and Codex** assisted with writing, visual development, programming, animation, editing, audio and verification. The stills in this catalogue come directly from the films. Each film’s production records identify the following contributions.
