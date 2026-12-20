@@ -6,7 +6,7 @@ A red swallow over a flooded city. A voice that keeps working after its owner go
 
 **14 titles · 15 cuts · 34 minutes 17 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
 
-Select a frame for the film notes. The mobile editions run the full length. The links download MP4 files directly from GitHub.
+Select a frame for the film notes. The mobile editions run the full length. MP4s are delivered from GitHub Releases or the AWERE PICTURES media host, as linked with each film.
 
 > **Viewing advice** — The chase and both Antwerp cuts contain rapid edits and flashes. The opening film includes fast camera motion and a bright transition.
 
