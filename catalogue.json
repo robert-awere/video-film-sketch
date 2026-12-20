@@ -2,6 +2,21 @@
   "edition": "v1.5.0",
   "films": [
     {
+      "title": "Seven Milliseconds",
+      "method": "Oscilloscope animation",
+      "notes": "films/Seven-Milliseconds.md",
+      "files": [
+        "Seven-Milliseconds-720p.mp4"
+      ],
+      "subtitles": [
+        "films/Seven-Milliseconds.vtt",
+        "films/Seven-Milliseconds.fr.vtt",
+        "films/Seven-Milliseconds.nl.vtt"
+      ],
+      "playback_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/c44d4376-d2dd-412d-9000-02adcce1548f.mp4",
+      "poster_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/27a9ee15-06e5-4881-9ce6-413d21326f36.jpg"
+    },
+    {
       "title": "Birds Eye-View Of The New-York Apocalypse",
       "method": "Scratchboard long take",
       "notes": "films/Birds-Eye-View.md",
@@ -563,6 +578,25 @@
       "video": "h264",
       "audio": "aac",
       "channels": 2
+    },
+    {
+      "filename": "Seven-Milliseconds-720p.mp4",
+      "bytes": 63711983,
+      "sha256": "fdd10f60b59578be8529ecb8e96b19880057329f91f786ed7568ff891b63afdd",
+      "seconds": 300,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "frames": 7200,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "subtitles": [
+        "eng",
+        "fra",
+        "nld"
+      ],
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/c44d4376-d2dd-412d-9000-02adcce1548f.mp4"
     }
   ],
   "supplements": [
