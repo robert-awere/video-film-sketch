@@ -4,6 +4,16 @@
 
 **Robert Awere** commissioned the work, set the creative briefs and directed the revisions. **OpenAI ChatGPT and Codex** assisted with writing, visual development, programming, animation, editing, audio and verification. The stills in this catalogue come directly from the films. Each film’s production records identify the following contributions.
 
+## The TOON
+
+[Film credits](films/The-TOON-V2.md) · [Source index](https://www.robertawere.com/films/the-toon-register.html)
+
+Robert Awere directed the narrated edition and authorised its synthetic voice performance. Motion photography by David Pickup, Altaf Shah and Miki Czetti. Cover photograph by Ray Bilcliff. Source credits and individual licences for all 118 photographs, historical prints and video sources accompany the film in the [release register](https://github.com/robert-awere/video-film-sketch/releases/download/v1.5.0/The-TOON-V2-Register.html). Original score by the production, *Iron / Water*.
+
+## The Register
+
+[Production credits and poem](films/The-Register.md)
+
 ## Frame 13
 
 [Film and chapter notes](films/Frame-13.md) · [All sources and individual footage credits](films/Frame-13-credits.txt) · [The galloping horse](SIGNATURE.md)

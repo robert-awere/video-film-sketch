@@ -120,3 +120,9 @@ These two prompts appear in the Astra demonstration kit. The first uses [the sho
 > The coupon takes 20% off the $100 duck. Shipping stays at $10. The variable keep is the fraction of the item price that the customer pays. Show the smallest code change that fixes the total. Keep the existing function signature. Write a regression test that fails on the original code and passes with the fix. Try free shipping too. Report expected and actual amounts for both versions. If you cannot run the tests, say so and give me the exact commands.
 
 > I want [outcome]. Use [file, clip or example] as evidence. Separate observations from assumptions. Follow [specific rule]. Check the result using [case that would expose a mistake]. Report what you tested, what happened, and anything you could not verify.
+
+## 14 · [The TOON](films/The-TOON-V2.md)
+
+**Abridged production brief** · Make a 297-second city symphony of Newcastle upon Tyne and Gateshead with authentic photography and film. Cut between eras and between daylight and night. Let the river, public spaces, churches, parks, stadiums and Angel of the North share the screen. Add the director’s voice sparingly, with English subtitles.
+
+**Method** · Lemomo’s City Symphony, a score at 120 beats per minute, archival match cuts, 24 fps playback and an authorised synthetic narration. The walking companion introduced by the first line returns at the close.

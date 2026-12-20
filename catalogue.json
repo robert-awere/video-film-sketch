@@ -1,5 +1,5 @@
 {
-  "edition": "v1.3.0",
+  "edition": "v1.5.0",
   "films": [
     {
       "title": "Birds Eye-View Of The New-York Apocalypse",
@@ -107,6 +107,24 @@
       "files": [
         "Frame-13-Landscape-1080p.mp4",
         "Frame-13-Landscape-720p.mp4"
+      ]
+    },
+    {
+      "title": "The Register",
+      "method": "Neo-noir poem",
+      "notes": "films/The-Register.md",
+      "files": [
+        "The-Register-1080p.mp4",
+        "The-Register-720p.mp4"
+      ]
+    },
+    {
+      "title": "The TOON (Old, New, Past And Present) - In 297 seconds",
+      "method": "City symphony",
+      "notes": "films/The-TOON-V2.md",
+      "files": [
+        "The-TOON-V2-1080p.mp4",
+        "The-TOON-V2-720p.mp4"
       ]
     }
   ],
@@ -489,6 +507,62 @@
       "audio": "aac",
       "channels": 2,
       "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.3.0/Frame-13-Landscape-720p.mp4"
+    },
+    {
+      "filename": "The-Register-1080p.mp4",
+      "bytes": 167240084,
+      "sha256": "a17230169a1d9330522f10fcc9bf5e7ef28c2625b9fcd6d49e4a4a6dcc05dda7",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.4.0/The-Register-1080p.mp4",
+      "seconds": 100,
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 2400,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2
+    },
+    {
+      "filename": "The-Register-720p.mp4",
+      "bytes": 22663012,
+      "sha256": "4996db981466824a5ff89d2e17555049fd3013141364e99ddbd8a2ecdd35b988",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.4.0/The-Register-720p.mp4",
+      "seconds": 100,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "frames": 2400,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2
+    },
+    {
+      "filename": "The-TOON-V2-1080p.mp4",
+      "bytes": 451580319,
+      "sha256": "fa457142e5caa28108508a2f4b9148c1308b39a29bc527114b8ce6ceb9b66f4e",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.5.0/The-TOON-V2-1080p.mp4",
+      "seconds": 297,
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 7128,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2
+    },
+    {
+      "filename": "The-TOON-V2-720p.mp4",
+      "bytes": 83182224,
+      "sha256": "a7f831cec35e19799c9beae335c407925e97f64ea8e1a4c046ef829ec2e0f2fa",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.5.0/The-TOON-V2-720p.mp4",
+      "seconds": 297,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "frames": 7128,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2
     }
   ],
   "supplements": [
@@ -503,6 +577,18 @@
       "bytes": 3396,
       "sha256": "2e764bf8849e13889a8643f011273b1a1f1dcd64c8caaeab73ad260ba445c9dc",
       "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.1.0/UAE-English.srt"
+    },
+    {
+      "filename": "The-TOON-V2-English.srt",
+      "bytes": 1465,
+      "sha256": "7b4f4a291a5ee543ce2c2756afc15f3aa4e49ed6c527d7bb137ad2b074f4624f",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.5.0/The-TOON-V2-English.srt"
+    },
+    {
+      "filename": "The-TOON-V2-Register.html",
+      "bytes": 410811,
+      "sha256": "e702f02c44f572e588aff5398e9179b505eb6f5c40fe4926139bc17f4f095d20",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.5.0/The-TOON-V2-Register.html"
     }
   ],
   "trailer": {

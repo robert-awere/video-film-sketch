@@ -4,13 +4,25 @@
 
 A red swallow over a flooded city. A voice that keeps working after its owner goes home. A hundred extra days of rent, counted out in porcelain.
 
-**11 titles · 12 cuts · 22 minutes 40 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
+**13 titles · 14 cuts · 29 minutes 17 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
 
 Select a frame for the film notes. The mobile editions run the full length. The links download MP4 files directly from GitHub.
 
 > **Viewing advice** — The chase and both Antwerp cuts contain rapid edits and flashes. The opening film includes fast camera motion and a bright transition.
 
-## Now showing · Frame 13
+## Now showing · The TOON
+
+[![The Tyne Bridge at blue hour, photographed by Ray Bilcliff](films/The-TOON-V2.jpg)](https://www.robertawere.com/films/#the-toon)
+
+**[Watch The TOON](https://www.robertawere.com/films/#the-toon)** · 4:57 · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.5.0/The-TOON-V2-1080p.mp4) · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.5.0/The-TOON-V2-720p.mp4) · [English subtitles](films/The-TOON-V2.vtt) · [Film notes](films/The-TOON-V2.md) · [118 sources](https://www.robertawere.com/films/the-toon-register.html)
+
+One more walk through Newcastle. Who would you take? A city symphony in eleven spoken passages, with a walk through Jesmond Dene and a moment of silence at St James’ Park. Contains rapid cuts.
+
+## The Register
+
+[Watch The Register](https://www.robertawere.com/films/#the-register) · 1:40 · [Film notes](films/The-Register.md) · [Release v1.4.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.4.0)
+
+## Frame 13
 
 [![A galloping horse suspended above the water at sunset](films/Frame-13.jpg)](https://www.robertawere.com/films/#frame-13)
 
@@ -66,6 +78,6 @@ The running time counts each cut once. The [seven-second checkout exercise](http
 
 Robert Awere commissioned and directed these projects with AI-assisted production by OpenAI ChatGPT and Codex. Individual makers, photographers, archives, data providers, type designers and software authors are listed in the [credits](CREDITS.md). Third-party materials retain their own terms.
 
-The repository holds the illustrated catalogue, production notes and English text tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. [Release v1.2.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) adds the launch trailer in two sizes. Its running time is separate from the programme. [Release v1.3.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.3.0) adds the two credited widescreen editions of Frame 13. GitHub’s automatic source archives contain the repository files only.
+The repository holds the illustrated catalogue, production notes and English text tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. [Release v1.2.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) adds the launch trailer in two sizes. Its running time is separate from the programme. [Release v1.3.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.3.0) adds the two credited widescreen editions of Frame 13. [Release v1.4.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.4.0) adds The Register. [Release v1.5.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.5.0) adds The TOON, the subtitle file and the searchable register. GitHub’s automatic source archives contain the repository files only.
 
 [Technical inventory](catalogue.json) · [SHA-256 checksums](SHA256SUMS.txt) · [Download and verification guide](VERIFY.md)
