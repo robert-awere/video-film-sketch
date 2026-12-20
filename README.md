@@ -4,13 +4,21 @@
 
 A red swallow over a flooded city. A voice that keeps working after its owner goes home. A hundred extra days of rent, counted out in porcelain.
 
-**13 titles · 14 cuts · 29 minutes 17 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
+**14 titles · 15 cuts · 34 minutes 17 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
 
 Select a frame for the film notes. The mobile editions run the full length. The links download MP4 files directly from GitHub.
 
 > **Viewing advice** — The chase and both Antwerp cuts contain rapid edits and flashes. The opening film includes fast camera motion and a bright transition.
 
-## Now showing · The TOON
+## Now showing · Seven Milliseconds
+
+[![Seven Milliseconds poster frame](https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/27a9ee15-06e5-4881-9ce6-413d21326f36.jpg)](https://www.robertawere.com/films/#seven-milliseconds)
+
+**[Watch Seven Milliseconds](https://www.robertawere.com/films/#seven-milliseconds)** · 5:00 · [720p viewing copy](https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/c44d4376-d2dd-412d-9000-02adcce1548f.mp4) · [English captions](films/Seven-Milliseconds.vtt) · [French](films/Seven-Milliseconds.fr.vtt) · [Dutch](films/Seven-Milliseconds.nl.vtt) · [Film notes and sources](films/Seven-Milliseconds.md)
+
+Two black holes. Three missing suns. One extraordinary sound. An oscilloscope-led science film built around the released GW150914 detector traces. Orbital imagery and explanatory sequences are reconstructions, clearly distinguished from measured data.
+
+## The TOON
 
 [![The Tyne Bridge at blue hour, photographed by Ray Bilcliff](films/The-TOON-V2.jpg)](https://www.robertawere.com/films/#the-toon)
 
