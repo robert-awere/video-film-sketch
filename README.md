@@ -1,14 +1,22 @@
 # Video · Film · Sketch
 
-**Robert Awere**  /  Volume 01  /  15–18 December 2026
+**Robert Awere**  /  Volume 01  /  15–20 December 2026
 
 A red swallow over a flooded city. A voice that keeps working after its owner goes home. A hundred extra days of rent, counted out in porcelain.
 
-**10 titles · 11 cuts · 19 minutes 20 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
+**11 titles · 12 cuts · 22 minutes 40 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
 
 Select a frame for the film notes. The mobile editions run the full length. The links download MP4 files directly from GitHub.
 
 > **Viewing advice** — The chase and both Antwerp cuts contain rapid edits and flashes. The opening film includes fast camera motion and a bright transition.
+
+## Now showing · Frame 13
+
+[![A galloping horse suspended above the water at sunset](films/Frame-13.jpg)](https://www.robertawere.com/films/#frame-13)
+
+**[Watch Frame 13](https://www.robertawere.com/films/#frame-13)** · 3:20 · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.3.0/Frame-13-Landscape-720p.mp4) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.3.0/Frame-13-Landscape-1080p.mp4) · [Production notes](films/Frame-13.md) · [Captions](films/Frame-13.vtt)
+
+What if Sallie Gardner kept going? Six styles carry a gallop beyond the last photograph. The closing credits introduce the [AWERE PICTURES signature](SIGNATURE.md). This film contains rapid cuts and pulsing light.
 
 ## The Last Cinema on the Internet
 
@@ -58,6 +66,6 @@ The running time counts each cut once. The [seven-second checkout exercise](http
 
 Robert Awere commissioned and directed these projects with AI-assisted production by OpenAI ChatGPT and Codex. Individual makers, photographers, archives, data providers, type designers and software authors are listed in the [credits](CREDITS.md). Third-party materials retain their own terms.
 
-The repository holds the illustrated catalogue, production notes and English text tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. [Release v1.2.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) adds the launch trailer in two sizes. Its running time is separate from the programme. GitHub’s automatic source archives contain the repository files only.
+The repository holds the illustrated catalogue, production notes and English text tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. [Release v1.2.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) adds the launch trailer in two sizes. Its running time is separate from the programme. [Release v1.3.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.3.0) adds the two credited widescreen editions of Frame 13. GitHub’s automatic source archives contain the repository files only.
 
 [Technical inventory](catalogue.json) · [SHA-256 checksums](SHA256SUMS.txt) · [Download and verification guide](VERIFY.md)

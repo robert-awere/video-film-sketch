@@ -1,5 +1,5 @@
 {
-  "edition": "v1.2.0",
+  "edition": "v1.3.0",
   "films": [
     {
       "title": "Birds Eye-View Of The New-York Apocalypse",
@@ -98,6 +98,15 @@
       "files": [
         "UAE-1949-2026-4K.mp4",
         "UAE-1949-2026-Mobile.mp4"
+      ]
+    },
+    {
+      "title": "Frame 13",
+      "method": "One gallop, six cuts",
+      "notes": "films/Frame-13.md",
+      "files": [
+        "Frame-13-Landscape-1080p.mp4",
+        "Frame-13-Landscape-720p.mp4"
       ]
     }
   ],
@@ -452,6 +461,34 @@
       "audio": "aac",
       "channels": 2,
       "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.2.0/Last-Cinema-B-Mobile.mp4"
+    },
+    {
+      "filename": "Frame-13-Landscape-1080p.mp4",
+      "bytes": 353294122,
+      "sha256": "94519b67a31247691d8782d3c6e9ca3af578d26f923abaf9527c44e73d2e2a6a",
+      "seconds": 200,
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 4800,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.3.0/Frame-13-Landscape-1080p.mp4"
+    },
+    {
+      "filename": "Frame-13-Landscape-720p.mp4",
+      "bytes": 58764888,
+      "sha256": "397661cfa095807675eefc3bde2f6bb2179f88b618afd03ded5fd5b9a3db9f56",
+      "seconds": 200,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "frames": 4800,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.3.0/Frame-13-Landscape-720p.mp4"
     }
   ],
   "supplements": [

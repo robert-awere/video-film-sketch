@@ -105,6 +105,12 @@ The preceding brief explored a population cartogram. The film chose China’s ch
 
 **Production method** · Magnum Opus in Immortal mode, with the Lemo-Opuscar Projection-Mapped Model style guide. An original C++ renderer draws the country relief and a grid of average city heights. Light carries the historical changes. The preservation package contains data, source, sound, font licences and a recovery test.
 
+## 12 · [Frame 13](films/Frame-13.md)
+
+**Abridged production brief** · Make a 200-second film for short-form creators, demonstrating four to six editing styles from Lemo-Opuscar. Recompose for landscape and add one closing credit card.
+
+Magnum Opus in Delusional mode. Six editing studies share one set of poses from an 1878 photographic print. A custom renderer and a score at 120 beats per minute tie the sequence together.
+
 ## Checkout exercise
 
 These two prompts appear in the Astra demonstration kit. The first uses [the short checkout clip](https://github.com/robert-awere/video-film-sketch/releases/download/v1.0.0/Astra-checkout.mp4). The second uses the example code from the original kit.

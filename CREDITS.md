@@ -4,6 +4,12 @@
 
 **Robert Awere** commissioned the work, set the creative briefs and directed the revisions. **OpenAI ChatGPT and Codex** assisted with writing, visual development, programming, animation, editing, audio and verification. The stills in this catalogue come directly from the films. Each film’s production records identify the following contributions.
 
+## Frame 13
+
+[Film and chapter notes](films/Frame-13.md) · [All sources and individual footage credits](films/Frame-13-credits.txt) · [The galloping horse](SIGNATURE.md)
+
+A Robert Awere production. Original animation, editing, effects and score *Elevens* by OpenAI Codex. The eleven poses in the studio mark come from Eadweard Muybridge’s 1878 photographs of Sallie Gardner. Six editing studies draw on Lemomo’s Lemo-Opuscar guides.
+
 ## The Last Cinema on the Internet
 
 [AWERE PICTURES launch trailer](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) · Creative direction by Robert Awere · 45 seconds · Stereo · English captions
