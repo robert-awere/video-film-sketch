@@ -1,5 +1,5 @@
 {
-  "edition": "v1.5.0",
+  "edition": "v1.6.0",
   "films": [
     {
       "title": "OPUS 5.6..The Start Of AGI? · Director’s Cut",
@@ -15,7 +15,8 @@
         "films/Opus-5.6-Directors-Cut.nl.vtt"
       ],
       "playback_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/8c004885-6f59-41fe-8b2f-d38d72d231cc.mp4",
-      "poster_url": "https://www.robertawere.com/films/opus-56-directors-cut.jpg"
+      "poster_url": "https://www.robertawere.com/films/opus-56-directors-cut.jpg",
+      "release": "https://github.com/robert-awere/video-film-sketch/releases/tag/v1.6.0"
     },
     {
       "title": "Seven Milliseconds",
@@ -635,7 +636,8 @@
         "fra",
         "nld"
       ],
-      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/e149fff2-d2ce-4fac-99d4-3733d6452d88.mp4"
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/e149fff2-d2ce-4fac-99d4-3733d6452d88.mp4",
+      "release_url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.6.0/Opus-5.6-Directors-Cut-4K.mp4"
     },
     {
       "filename": "Opus-5.6-Directors-Cut-Mobile.mp4",
@@ -658,7 +660,8 @@
         "fra",
         "nld"
       ],
-      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/8c004885-6f59-41fe-8b2f-d38d72d231cc.mp4"
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/8c004885-6f59-41fe-8b2f-d38d72d231cc.mp4",
+      "release_url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.6.0/Opus-5.6-Directors-Cut-Mobile.mp4"
     }
   ],
   "supplements": [

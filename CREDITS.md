@@ -2,7 +2,7 @@
 
 ## OPUS 5.6..The Start Of AGI? · Director’s Cut
 
-[Production record and sources](films/Opus-5.6-Directors-Cut.md) · [Watch in The Screening Room](https://www.robertawere.com/films/#opus-56-directors-cut) · [4K](https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/e149fff2-d2ce-4fac-99d4-3733d6452d88.mp4) · [720p](https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/8c004885-6f59-41fe-8b2f-d38d72d231cc.mp4)
+[Production record and sources](films/Opus-5.6-Directors-Cut.md) · [Watch in The Screening Room](https://www.robertawere.com/films/#opus-56-directors-cut) · [4K](https://github.com/robert-awere/video-film-sketch/releases/download/v1.6.0/Opus-5.6-Directors-Cut-4K.mp4) · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.6.0/Opus-5.6-Directors-Cut-Mobile.mp4)
 
 Directed by Robert Awere for AWERE PICTURES. Original animation, score, sound and editing with OpenAI Codex. The film illustrates Anthropic’s published tests. The closing puzzle is an original thought experiment. The authorised synthetic narration uses the previous remaster with Kyutai Pocket TTS. The closing signature draws on Eadweard Muybridge’s 1878 horse study.
 

@@ -12,9 +12,8 @@ gh release download v1.2.0 --repo robert-awere/video-film-sketch --pattern '*.mp
 gh release download v1.3.0 --repo robert-awere/video-film-sketch --pattern '*.mp4' --dir screenings
 gh release download v1.4.0 --repo robert-awere/video-film-sketch --dir screenings
 gh release download v1.5.0 --repo robert-awere/video-film-sketch --dir screenings
+gh release download v1.6.0 --repo robert-awere/video-film-sketch --dir screenings
 curl -fL 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/c44d4376-d2dd-412d-9000-02adcce1548f.mp4' -o screenings/Seven-Milliseconds-720p.mp4
-curl -fL 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/e149fff2-d2ce-4fac-99d4-3733d6452d88.mp4' -o screenings/Opus-5.6-Directors-Cut-4K.mp4
-curl -fL 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/8c004885-6f59-41fe-8b2f-d38d72d231cc.mp4' -o screenings/Opus-5.6-Directors-Cut-Mobile.mp4
 ```
 
 From a clone of this repository, with the downloads in `screenings/`, run the matching command. Every line should end in `OK`.

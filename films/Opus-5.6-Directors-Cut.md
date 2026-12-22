@@ -5,7 +5,7 @@
 
 [![The sun in the mechanical iris](Opus-5.6-Directors-Cut.jpg)](https://www.robertawere.com/films/#opus-56-directors-cut)
 
-[Watch in The Screening Room](https://www.robertawere.com/films/#opus-56-directors-cut) · [4K](https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/e149fff2-d2ce-4fac-99d4-3733d6452d88.mp4) · [720p](https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/8c004885-6f59-41fe-8b2f-d38d72d231cc.mp4)
+[Watch in The Screening Room](https://www.robertawere.com/films/#opus-56-directors-cut) · [4K](https://github.com/robert-awere/video-film-sketch/releases/download/v1.6.0/Opus-5.6-Directors-Cut-4K.mp4) · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.6.0/Opus-5.6-Directors-Cut-Mobile.mp4)
 
 **WebVTT captions** · [English](Opus-5.6-Directors-Cut.vtt) · [Français](Opus-5.6-Directors-Cut.fr.vtt) · [Nederlands](Opus-5.6-Directors-Cut.nl.vtt)
 
