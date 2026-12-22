@@ -1,16 +1,26 @@
 # Video · Film · Sketch
 
-**Robert Awere**  /  Volume 01  /  15–20 December 2026
+**Robert Awere**  /  Volume 01  /  15–22 December 2026
 
 A red swallow over a flooded city. A voice that keeps working after its owner goes home. A hundred extra days of rent, counted out in porcelain.
 
-**14 titles · 15 cuts · 34 minutes 17 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
+**15 titles · 16 cuts · 35 minutes 47 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
 
 Select a frame for the film notes. The mobile editions run the full length. MP4s are delivered from GitHub Releases or the AWERE PICTURES media host, as linked with each film.
 
 > **Viewing advice** — The chase and both Antwerp cuts contain rapid edits and flashes. The opening film includes fast camera motion and a bright transition.
 
-## Now showing · Seven Milliseconds
+## Now showing · OPUS 5.6..The Start Of AGI? · Director’s Cut
+
+[![A mechanical eye with a red sun at its centre](films/Opus-5.6-Directors-Cut.jpg)](https://www.robertawere.com/films/#opus-56-directors-cut)
+
+**[Watch in The Screening Room](https://www.robertawere.com/films/#opus-56-directors-cut) · [4K](https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/e149fff2-d2ce-4fac-99d4-3733d6452d88.mp4) · [720p](https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/8c004885-6f59-41fe-8b2f-d38d72d231cc.mp4)** · 1:30 · [Film notes and credits](films/Opus-5.6-Directors-Cut.md)
+
+A machine solves a puzzle. How long before it questions the puzzle itself? Follow a single red sun through a jigsaw, a virtual computer and the copper tracks of a motor.
+
+**Subtitles** · [English](films/Opus-5.6-Directors-Cut.vtt) · [Français](films/Opus-5.6-Directors-Cut.fr.vtt) · [Nederlands](films/Opus-5.6-Directors-Cut.nl.vtt)
+
+## Seven Milliseconds
 
 [![Seven Milliseconds poster frame](https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/27a9ee15-06e5-4881-9ce6-413d21326f36.jpg)](https://www.robertawere.com/films/#seven-milliseconds)
 
@@ -86,6 +96,6 @@ The running time counts each cut once. The [seven-second checkout exercise](http
 
 Robert Awere commissioned and directed these projects with AI-assisted production by OpenAI ChatGPT and Codex. Individual makers, photographers, archives, data providers, type designers and software authors are listed in the [credits](CREDITS.md). Third-party materials retain their own terms.
 
-The repository holds the illustrated catalogue, production notes and English text tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. [Release v1.2.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) adds the launch trailer in two sizes. Its running time is separate from the programme. [Release v1.3.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.3.0) adds the two credited widescreen editions of Frame 13. [Release v1.4.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.4.0) adds The Register. [Release v1.5.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.5.0) adds The TOON, the subtitle file and the searchable register. GitHub’s automatic source archives contain the repository files only.
+The repository holds the illustrated catalogue, production notes and subtitle tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. [Release v1.2.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) adds the launch trailer in two sizes. Its running time is separate from the programme. [Release v1.3.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.3.0) adds the two credited widescreen editions of Frame 13. [Release v1.4.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.4.0) adds The Register. [Release v1.5.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.5.0) adds The TOON, the subtitle file and the searchable register. GitHub’s automatic source archives contain the repository files only.
 
 [Technical inventory](catalogue.json) · [SHA-256 checksums](SHA256SUMS.txt) · [Download and verification guide](VERIFY.md)

@@ -126,3 +126,13 @@ These two prompts appear in the Astra demonstration kit. The first uses [the sho
 **Abridged production brief** · Make a 297-second city symphony of Newcastle upon Tyne and Gateshead with authentic photography and film. Cut between eras and between daylight and night. Let the river, public spaces, churches, parks, stadiums and Angel of the North share the screen. Add the director’s voice sparingly, with English subtitles.
 
 **Method** · Lemomo’s City Symphony, a score at 120 beats per minute, archival match cuts, 24 fps playback and an authorised synthetic narration. The walking companion introduced by the first line returns at the close.
+
+## 15 · [Seven Milliseconds](films/Seven-Milliseconds.md)
+
+**Abridged production brief** · Create a five-minute science film about GW150914, using oscilloscope animation and the measured LIGO traces, with occasional narration in Robert Awere's authorised synthetic voice.
+
+## 16 · [OPUS 5.6..The Start Of AGI? · Director’s Cut](films/Opus-5.6-Directors-Cut.md)
+
+**Abridged production brief** · Make a 90-second 4K documentary about Claude Opus 5.6. Keep the remastered voiceover untouched. Let the final puzzle ask what the benchmarks leave open.
+
+**Method** · The sun moves from a mountain print to the clock, the shaft of an exploded 3D motor and a mechanical iris. Skia draws the print, pieces, clock, circuits and eye. A custom C++ renderer draws the motor. The camera uses [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill). A separate stereo score layer preserves the timing and level of the remastered narration.

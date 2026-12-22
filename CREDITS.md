@@ -1,5 +1,13 @@
 # Credits and sources
 
+## OPUS 5.6..The Start Of AGI? · Director’s Cut
+
+[Production record and sources](films/Opus-5.6-Directors-Cut.md) · [Watch in The Screening Room](https://www.robertawere.com/films/#opus-56-directors-cut) · [4K](https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/e149fff2-d2ce-4fac-99d4-3733d6452d88.mp4) · [720p](https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/8c004885-6f59-41fe-8b2f-d38d72d231cc.mp4)
+
+Directed by Robert Awere for AWERE PICTURES. Original animation, score, sound and editing with OpenAI Codex. The film illustrates Anthropic’s published tests. The closing puzzle is an original thought experiment. The authorised synthetic narration uses the previous remaster with Kyutai Pocket TTS. The closing signature draws on Eadweard Muybridge’s 1878 horse study.
+
+[English](films/Opus-5.6-Directors-Cut.vtt) · [Français](films/Opus-5.6-Directors-Cut.fr.vtt) · [Nederlands](films/Opus-5.6-Directors-Cut.nl.vtt)
+
 ## Seven Milliseconds
 
 [Film notes and scientific sources](films/Seven-Milliseconds.md) · [720p viewing copy](<https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/c44d4376-d2dd-412d-9000-02adcce1548f.mp4>) · [English, French and Dutch captions](films/)
