@@ -1,5 +1,11 @@
 # Credits and sources
 
+## The City Beneath Your Feet · The Deep Scan Edition
+
+[Watch in The Screening Room](https://www.robertawere.com/films/#deep-scan) · [Compare V1 and V3](https://www.robertawere.com/films/deep-scan-register.html) · [Full credits, licences and 17 photographic sources](films/Deep-Scan.md) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/The-City-Beneath-Your-Feet-V3-Deep-Scan-1080p.mp4) · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/The-City-Beneath-Your-Feet-V3-Deep-Scan-720p.mp4)
+
+Creative direction by Robert Awere. Authorised synthetic narration based on his voice. The aerial views use Environment Agency data under OGL v3.0. The underground scenes, X-ray and thermal images are reconstructions. The [comparison viewer](https://www.robertawere.com/films/deep-scan-register.html) includes the source images and individual attribution links.
+
 ## OPUS 5.6..The Start Of AGI? · Director’s Cut
 
 [Production record and sources](films/Opus-5.6-Directors-Cut.md) · [Watch in The Screening Room](https://www.robertawere.com/films/#opus-56-directors-cut) · [4K](https://github.com/robert-awere/video-film-sketch/releases/download/v1.6.0/Opus-5.6-Directors-Cut-4K.mp4) · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.6.0/Opus-5.6-Directors-Cut-Mobile.mp4)

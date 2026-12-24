@@ -1,16 +1,26 @@
 # Video · Film · Sketch
 
-**Robert Awere**  /  Volume 01  /  15–22 December 2026
+**Robert Awere**  /  Volume 01  /  15–24 December 2026
 
 A red swallow over a flooded city. A voice that keeps working after its owner goes home. A hundred extra days of rent, counted out in porcelain.
 
-**15 titles · 16 cuts · 35 minutes 47 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
+**16 titles · 17 cuts · 40 minutes 47 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
 
 Select a frame for the film notes. The mobile editions run the full length. MP4s are delivered from GitHub Releases or the AWERE PICTURES media host, as linked with each film.
 
 > **Viewing advice** — The chase and both Antwerp cuts contain rapid edits and flashes. The opening film includes fast camera motion and a bright transition.
 
-## Now showing · OPUS 5.6..The Start Of AGI? · Director’s Cut
+## Now showing · The City Beneath Your Feet · The Deep Scan Edition
+
+[![St Paul’s Cathedral appears in the London point cloud](films/Deep-Scan.jpg)](https://www.robertawere.com/films/#deep-scan)
+
+**[Watch in The Screening Room](https://www.robertawere.com/films/#deep-scan) · [Compare V1 and V3](https://www.robertawere.com/films/deep-scan-register.html)** · 5:00 · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/The-City-Beneath-Your-Feet-V3-Deep-Scan-1080p.mp4) · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/The-City-Beneath-Your-Feet-V3-Deep-Scan-720p.mp4)
+
+A lost river runs under Farringdon. Letters race through a tunnel without a driver. A train crosses London and warms a room its passengers will never see.
+
+**Subtitles** · [English](films/Deep-Scan.vtt) · [Français](films/Deep-Scan.fr.vtt) · [Nederlands](films/Deep-Scan.nl.vtt) · [Credits and photographic sources](films/Deep-Scan.md)
+
+## OPUS 5.6..The Start Of AGI? · Director’s Cut
 
 [![A mechanical eye with a red sun at its centre](films/Opus-5.6-Directors-Cut.jpg)](https://www.robertawere.com/films/#opus-56-directors-cut)
 
@@ -96,6 +106,6 @@ The running time counts each cut once. The [seven-second checkout exercise](http
 
 Robert Awere commissioned and directed these projects with AI-assisted production by OpenAI ChatGPT and Codex. Individual makers, photographers, archives, data providers, type designers and software authors are listed in the [credits](CREDITS.md). Third-party materials retain their own terms.
 
-The repository holds the illustrated catalogue, production notes and subtitle tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. [Release v1.2.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) adds the launch trailer in two sizes. Its running time is separate from the programme. [Release v1.3.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.3.0) adds the two credited widescreen editions of Frame 13. [Release v1.4.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.4.0) adds The Register. [Release v1.5.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.5.0) adds The TOON, the subtitle file and the searchable register. [Release v1.6.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.6.0) includes OPUS 5.6 in 4K and 720p with English, French and Dutch captions. GitHub’s automatic source archives contain the repository files only.
+The repository holds the illustrated catalogue, production notes and subtitle tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. [Release v1.2.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) adds the launch trailer in two sizes. Its running time is separate from the programme. [Release v1.3.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.3.0) adds the two credited widescreen editions of Frame 13. [Release v1.4.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.4.0) adds The Register. [Release v1.5.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.5.0) adds The TOON, the subtitle file and the searchable register. [Release v1.6.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.6.0) includes OPUS 5.6 in 4K and 720p with English, French and Dutch captions. [Release v1.7.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.7.0) includes The Deep Scan Edition, the interactive comparison viewer and 3 subtitle tracks. GitHub’s automatic source archives contain the repository files only.
 
 [Technical inventory](catalogue.json) · [SHA-256 checksums](SHA256SUMS.txt) · [Download and verification guide](VERIFY.md)

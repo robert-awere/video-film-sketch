@@ -136,3 +136,13 @@ These two prompts appear in the Astra demonstration kit. The first uses [the sho
 **Abridged production brief** · Make a 90-second 4K documentary about Claude Opus 5.6. Keep the remastered voiceover untouched. Let the final puzzle ask what the benchmarks leave open.
 
 **Method** · The sun moves from a mountain print to the clock, the shaft of an exploded 3D motor and a mechanical iris. Skia draws the print, pieces, clock, circuits and eye. A custom C++ renderer draws the motor. The camera uses [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill). A separate stereo score layer preserves the timing and level of the remastered narration.
+
+## 17 · [The City Beneath Your Feet · The Deep Scan Edition](films/Deep-Scan.md)
+
+**Direction · abridged**
+
+> Keep V1’s visual identity and soundtrack, V2’s narration and make the LiDAR/X-ray imagery breathtakingly realistic.
+
+**Method** · Project London elevation grids with directional light. Reconstruct the visible structure of the sewers and railway from photographs. Pass a virtual scanner through a 3D Mail Rail vehicle to reveal a single letter. Carry the warmth of a second railway into a home.
+
+[Compare the same 8 frames in both cuts](https://www.robertawere.com/films/deep-scan-register.html)

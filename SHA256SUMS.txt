@@ -39,3 +39,9 @@ a9cd09ae7c74dbe7c33692a284a9899ce97bdb4f36fb687749bdf0adf86240bc  Opus-5.6-Direc
 53aed16edd0cec080ed909b892f40192b3d1e3322b66f9c85300532907d8b31d  Opus-5.6-Directors-Cut.fr.vtt
 1b825c3544780d8f7db7c48b14ada878a6ad8c6721faa146f3c13f020b1312d1  Opus-5.6-Directors-Cut.nl.vtt
 dae2167900e7f9f51224029b587690f0f74d941fc6fa15455e5f9ea0c1531c73  Opus-5.6-Directors-Cut.vtt
+1093a2d2cb50553c8e7e13e00c032463df27c4a542b939882055e6ce06347738  Deep-Scan-Register.html
+88b814790ee85f3c8e01bacf29815cc4b0d9c0c258944481ca161509f8c13ff0  Deep-Scan.fr.vtt
+fb32fd3e92dd83d5d72112880e85eb8ee31cce6a198edd0c47a7e3608538eb5c  Deep-Scan.nl.vtt
+26b23bbb5b5ab4015d8d4854c5b5b6f378bbaf576ab0891ee0ee1ec212aaf182  Deep-Scan.vtt
+f7810e1e9d7962bd6a3a749ac40f23c1c7f4d99885c987bf50a43bdd8473cbf3  The-City-Beneath-Your-Feet-V3-Deep-Scan-1080p.mp4
+f02ecaf3a481c80ea5322d107069b6293a57f780f361907d94f5811ebcc44bab  The-City-Beneath-Your-Feet-V3-Deep-Scan-720p.mp4

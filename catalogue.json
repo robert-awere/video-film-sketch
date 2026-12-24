@@ -1,6 +1,24 @@
 {
-  "edition": "v1.6.0",
+  "edition": "v1.7.0",
   "films": [
+    {
+      "title": "The City Beneath Your Feet · The Deep Scan Edition",
+      "method": "LiDAR survey, X-ray reconstruction and thermal simulation",
+      "notes": "films/Deep-Scan.md",
+      "files": [
+        "The-City-Beneath-Your-Feet-V3-Deep-Scan-1080p.mp4",
+        "The-City-Beneath-Your-Feet-V3-Deep-Scan-720p.mp4"
+      ],
+      "subtitles": [
+        "films/Deep-Scan.vtt",
+        "films/Deep-Scan.fr.vtt",
+        "films/Deep-Scan.nl.vtt"
+      ],
+      "playback_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/cdcc5fcc-27e6-4117-96f5-6425d434fbe6.mp4",
+      "poster_url": "https://www.robertawere.com/films/deep-scan.jpg",
+      "release": "https://github.com/robert-awere/video-film-sketch/releases/tag/v1.7.0",
+      "comparison_url": "https://www.robertawere.com/films/deep-scan-register.html"
+    },
     {
       "title": "OPUS 5.6..The Start Of AGI? · Director’s Cut",
       "method": "Animated documentary",
@@ -662,6 +680,54 @@
       ],
       "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/8c004885-6f59-41fe-8b2f-d38d72d231cc.mp4",
       "release_url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.6.0/Opus-5.6-Directors-Cut-Mobile.mp4"
+    },
+    {
+      "filename": "The-City-Beneath-Your-Feet-V3-Deep-Scan-1080p.mp4",
+      "bytes": 448486585,
+      "sha256": "f7810e1e9d7962bd6a3a749ac40f23c1c7f4d99885c987bf50a43bdd8473cbf3",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/The-City-Beneath-Your-Feet-V3-Deep-Scan-1080p.mp4",
+      "seconds": 300,
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 7200,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "audio_tracks": [
+        "Robert Awere • AI narration + score",
+        "Original soundtrack • no narration"
+      ],
+      "subtitles": [
+        "eng",
+        "fra",
+        "nld"
+      ],
+      "release_url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/The-City-Beneath-Your-Feet-V3-Deep-Scan-1080p.mp4"
+    },
+    {
+      "filename": "The-City-Beneath-Your-Feet-V3-Deep-Scan-720p.mp4",
+      "bytes": 128529589,
+      "sha256": "f02ecaf3a481c80ea5322d107069b6293a57f780f361907d94f5811ebcc44bab",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/The-City-Beneath-Your-Feet-V3-Deep-Scan-720p.mp4",
+      "seconds": 300,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "frames": 7200,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "audio_tracks": [
+        "Robert Awere • AI narration + score",
+        "Original soundtrack • no narration"
+      ],
+      "subtitles": [
+        "eng",
+        "fra",
+        "nld"
+      ],
+      "release_url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/The-City-Beneath-Your-Feet-V3-Deep-Scan-720p.mp4"
     }
   ],
   "supplements": [
@@ -688,6 +754,30 @@
       "bytes": 410811,
       "sha256": "e702f02c44f572e588aff5398e9179b505eb6f5c40fe4926139bc17f4f095d20",
       "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.5.0/The-TOON-V2-Register.html"
+    },
+    {
+      "filename": "Deep-Scan-Register.html",
+      "bytes": 4246986,
+      "sha256": "1093a2d2cb50553c8e7e13e00c032463df27c4a542b939882055e6ce06347738",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/Deep-Scan-Register.html"
+    },
+    {
+      "filename": "Deep-Scan.fr.vtt",
+      "bytes": 3485,
+      "sha256": "88b814790ee85f3c8e01bacf29815cc4b0d9c0c258944481ca161509f8c13ff0",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/Deep-Scan.fr.vtt"
+    },
+    {
+      "filename": "Deep-Scan.nl.vtt",
+      "bytes": 3373,
+      "sha256": "fb32fd3e92dd83d5d72112880e85eb8ee31cce6a198edd0c47a7e3608538eb5c",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/Deep-Scan.nl.vtt"
+    },
+    {
+      "filename": "Deep-Scan.vtt",
+      "bytes": 3297,
+      "sha256": "26b23bbb5b5ab4015d8d4854c5b5b6f378bbaf576ab0891ee0ee1ec212aaf182",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/Deep-Scan.vtt"
     }
   ],
   "trailer": {
