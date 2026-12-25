@@ -14,6 +14,7 @@ gh release download v1.4.0 --repo robert-awere/video-film-sketch --dir screening
 gh release download v1.5.0 --repo robert-awere/video-film-sketch --dir screenings
 gh release download v1.6.0 --repo robert-awere/video-film-sketch --dir screenings
 gh release download v1.7.0 --repo robert-awere/video-film-sketch --dir screenings
+gh release download v1.8.0 --repo robert-awere/video-film-sketch --dir screenings
 curl -fL 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DzQnERc8SaC1asLQkyPFnipUMq/c44d4376-d2dd-412d-9000-02adcce1548f.mp4' -o screenings/Seven-Milliseconds-720p.mp4
 ```
 

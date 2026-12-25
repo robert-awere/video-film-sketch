@@ -146,3 +146,11 @@ These two prompts appear in the Astra demonstration kit. The first uses [the sho
 **Method** · Project London elevation grids with directional light. Reconstruct the visible structure of the sewers and railway from photographs. Pass a virtual scanner through a 3D Mail Rail vehicle to reveal a single letter. Carry the warmth of a second railway into a home.
 
 [Compare the same 8 frames in both cuts](https://www.robertawere.com/films/deep-scan-register.html)
+
+## 18 · [Big Ben · The Artist’s Hand](films/Big-Ben-V4.md)
+
+**Direction · excerpt**
+
+> Keep the slower sketching pace, original sound and magical ending.
+
+**Method** · Time the pencil lifts and turns of a filmed hand against 54 strokes. Let the paper show between the graphite marks. Bring the minute hand to 1:00 just after the pencil leaves the dial. Keep the 90-second cut intact and carry the ticking into the credits.

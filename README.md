@@ -1,16 +1,26 @@
 # Video · Film · Sketch
 
-**Robert Awere**  /  Volume 01  /  15–24 December 2026
+**Robert Awere**  /  Volume 01  /  15–25 December 2026
 
 A red swallow over a flooded city. A voice that keeps working after its owner goes home. A hundred extra days of rent, counted out in porcelain.
 
-**16 titles · 17 cuts · 40 minutes 47 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
+**17 titles · 18 cuts · 42 minutes 28 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
 
 Select a frame for the film notes. The mobile editions run the full length. MP4s are delivered from GitHub Releases or the AWERE PICTURES media host, as linked with each film.
 
-> **Viewing advice** — The chase and both Antwerp cuts contain rapid edits and flashes. The opening film includes fast camera motion and a bright transition.
+> **Viewing advice** — The chase and both Antwerp cuts contain rapid edits and flashes. The Deep Scan Edition includes fast camera motion and a bright transition.
 
-## Now showing · The City Beneath Your Feet · The Deep Scan Edition
+## Now showing · Big Ben · The Artist’s Hand
+
+[![A green pencil touches the centre of Big Ben’s clock face](films/Big-Ben-V4.jpg)](https://www.robertawere.com/films/#big-ben-v4)
+
+**[Watch in The Screening Room](https://www.robertawere.com/films/#big-ben-v4)** · 1:41 · [4K](https://github.com/robert-awere/video-film-sketch/releases/download/v1.8.0/Big-Ben-V4-Credited-4K.mp4) · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.8.0/Big-Ben-V4-Credited-720p.mp4)
+
+A pencil draws the hands of Big Ben. For a moment, the artist and the clock are keeping the same time.
+
+**Captions** · [English](films/Big-Ben-V4.vtt) · [Français](films/Big-Ben-V4.fr.vtt) · [Nederlands](films/Big-Ben-V4.nl.vtt) · [The 3 studies, credits and sources](films/Big-Ben-V4.md)
+
+## The City Beneath Your Feet · The Deep Scan Edition
 
 [![St Paul’s Cathedral appears in the London point cloud](films/Deep-Scan.jpg)](https://www.robertawere.com/films/#deep-scan)
 
@@ -106,6 +116,6 @@ The running time counts each cut once. The [seven-second checkout exercise](http
 
 Robert Awere commissioned and directed these projects with AI-assisted production by OpenAI ChatGPT and Codex. Individual makers, photographers, archives, data providers, type designers and software authors are listed in the [credits](CREDITS.md). Third-party materials retain their own terms.
 
-The repository holds the illustrated catalogue, production notes and subtitle tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. [Release v1.2.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) adds the launch trailer in two sizes. Its running time is separate from the programme. [Release v1.3.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.3.0) adds the two credited widescreen editions of Frame 13. [Release v1.4.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.4.0) adds The Register. [Release v1.5.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.5.0) adds The TOON, the subtitle file and the searchable register. [Release v1.6.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.6.0) includes OPUS 5.6 in 4K and 720p with English, French and Dutch captions. [Release v1.7.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.7.0) includes The Deep Scan Edition, the interactive comparison viewer and 3 subtitle tracks. GitHub’s automatic source archives contain the repository files only.
+The repository holds the illustrated catalogue, production notes and subtitle tracks. [Release v1.0.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.0.0) holds the 21 original MP4s. [Release v1.1.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.1.0) adds the two UAE editions, English captions and production archive. [Release v1.2.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.2.0) adds the launch trailer in two sizes. Its running time is separate from the programme. [Release v1.3.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.3.0) adds the two credited widescreen editions of Frame 13. [Release v1.4.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.4.0) adds The Register. [Release v1.5.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.5.0) adds The TOON, the subtitle file and the searchable register. [Release v1.6.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.6.0) includes OPUS 5.6 in 4K and 720p with English, French and Dutch captions. [Release v1.7.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.7.0) includes The Deep Scan Edition, the interactive comparison viewer and 3 subtitle tracks. [Release v1.8.0](https://github.com/robert-awere/video-film-sketch/releases/tag/v1.8.0) includes Big Ben V4 in 4K and 720p with 3 caption tracks. For individual films, choose the named MP4 assets on each release page.
 
 [Technical inventory](catalogue.json) · [SHA-256 checksums](SHA256SUMS.txt) · [Download and verification guide](VERIFY.md)

@@ -1,5 +1,13 @@
 # Credits and sources
 
+## Big Ben · The Artist’s Hand
+
+[Watch in The Screening Room](https://www.robertawere.com/films/#big-ben-v4) · [Film notes and sources](films/Big-Ben-V4.md) · [4K](https://github.com/robert-awere/video-film-sketch/releases/download/v1.8.0/Big-Ben-V4-Credited-4K.mp4) · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.8.0/Big-Ben-V4-Credited-720p.mp4)
+
+A film by Robert Awere for AWERE PICTURES. Ivan S filmed the hand and pencil. The drawing uses Alex Greenshpun’s AniDoodle. Robert Awere and OpenAI Codex created the animation and sound. The [studio horse](SIGNATURE.md) runs through the closing credits.
+
+[English](films/Big-Ben-V4.vtt) · [Français](films/Big-Ben-V4.fr.vtt) · [Nederlands](films/Big-Ben-V4.nl.vtt)
+
 ## The City Beneath Your Feet · The Deep Scan Edition
 
 [Watch in The Screening Room](https://www.robertawere.com/films/#deep-scan) · [Compare V1 and V3](https://www.robertawere.com/films/deep-scan-register.html) · [Full credits, licences and 17 photographic sources](films/Deep-Scan.md) · [1080p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/The-City-Beneath-Your-Feet-V3-Deep-Scan-1080p.mp4) · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.7.0/The-City-Beneath-Your-Feet-V3-Deep-Scan-720p.mp4)
