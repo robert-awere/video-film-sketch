@@ -1,0 +1,35 @@
+name: Publish Big Ben V4
+on:
+  push:
+    branches:
+      - release/big-ben-v4
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'robert-awere/video-film-sketch' && github.event.created
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Assemble and verify both masters
+        run: |
+          set -euo pipefail
+          for size in 4K 720p; do
+            file="Big-Ben-V4-Credited-$size.mp4"
+            cat "editions/$file".part?? > "$file"
+          done
+          sha256sum --check editions/SHA256SUMS.txt
+      - name: Publish the 2 films and 3 reviewed subtitles
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.8.0 --repo robert-awere/video-film-sketch --target "$GITHUB_SHA" \
+            --title "Big Ben · The Artist’s Hand" \
+            --notes "A film by Robert Awere for AWERE PICTURES. The original 90-second sketch and bell, followed by 11 seconds of credits. Both editions include 48 kHz stereo. Choose 4K or 720p and a caption track in English, French or Dutch.
+
+          [Watch in The Screening Room](https://www.robertawere.com/films/#big-ben-v4) · [Production notes and credits](https://github.com/robert-awere/video-film-sketch/blob/main/films/Big-Ben-V4.md)" \
+            Big-Ben-V4-Credited-4K.mp4 Big-Ben-V4-Credited-720p.mp4 \
+            films/Big-Ben-V4.vtt films/Big-Ben-V4.fr.vtt films/Big-Ben-V4.nl.vtt
