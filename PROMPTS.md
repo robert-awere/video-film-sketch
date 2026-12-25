@@ -154,3 +154,11 @@ These two prompts appear in the Astra demonstration kit. The first uses [the sho
 > Keep the slower sketching pace, original sound and magical ending.
 
 **Method** · Time the pencil lifts and turns of a filmed hand against 54 strokes. Let the paper show between the graphite marks. Bring the minute hand to 1:00 just after the pencil leaves the dial. Keep the 90-second cut intact and carry the ticking into the credits.
+
+## 19 · [Inside Michelangelo · Painting Odyssey — Episode 01](films/Inside-Michelangelo-V3.md)
+
+**Original direction · excerpt**
+
+> Maintain the likeness, detail, colour and form of the original painting throughout the flight behind BOTH figures.
+
+The final edit combines frontal details from the fresco with 3 painted reverse angles, projected reliefs, the approved score and the AWERE PICTURES signature.

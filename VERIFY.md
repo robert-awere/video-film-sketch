@@ -6,6 +6,7 @@ For a single film, choose a viewing copy or master in the [programme](README.md)
 
 ```sh
 mkdir -p screenings
+gh release download v1.9.0 --repo robert-awere/video-film-sketch --dir screenings
 gh release download v1.0.0 --repo robert-awere/video-film-sketch --pattern '*.mp4' --dir screenings
 gh release download v1.1.0 --repo robert-awere/video-film-sketch --pattern 'UAE-*' --dir screenings
 gh release download v1.2.0 --repo robert-awere/video-film-sketch --pattern '*.mp4' --dir screenings

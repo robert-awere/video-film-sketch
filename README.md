@@ -4,13 +4,23 @@
 
 A red swallow over a flooded city. A voice that keeps working after its owner goes home. A hundred extra days of rent, counted out in porcelain.
 
-**17 titles · 18 cuts · 42 minutes 28 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
+**18 titles · 19 cuts · 43 minutes 23 seconds**  ·  [Download the films](https://github.com/robert-awere/video-film-sketch/releases)  ·  [Prompts & skills](PROMPTS.md)  ·  [Credits](CREDITS.md)  ·  [English text tracks](captions/)
 
 Select a frame for the film notes. The mobile editions run the full length. MP4s are delivered from GitHub Releases or the AWERE PICTURES media host, as linked with each film.
 
 > **Viewing advice** — The chase and both Antwerp cuts contain rapid edits and flashes. The Deep Scan Edition includes fast camera motion and a bright transition.
 
-## Now showing · Big Ben · The Artist’s Hand
+## Now showing · Inside Michelangelo · Painting Odyssey — Episode 01
+
+[![The gap between the hands from the other side of the fresco](films/Inside-Michelangelo-V3.jpg)](https://www.robertawere.com/films/#inside-michelangelo)
+
+**[Watch in The Screening Room](https://www.robertawere.com/films/#inside-michelangelo) · [4K](https://github.com/robert-awere/video-film-sketch/releases/download/v1.9.0/Inside-Michelangelo-V3-4K.mp4) · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.9.0/Inside-Michelangelo-V3-720p.mp4)** · 0:55 · [Director’s Notebook and credits](films/Inside-Michelangelo-V3.md)
+
+From behind Adam’s shoulder the Creator looks close. From inside the red mantle, Adam looks impossibly far away. A flight through Michelangelo’s *The Creation of Adam* in 3 imagined reverse views. Contains classical nudity.
+
+**Captions** · [English](films/Inside-Michelangelo-V3.vtt) · [Français](films/Inside-Michelangelo-V3.fr.vtt) · [Nederlands](films/Inside-Michelangelo-V3.nl.vtt)
+
+## Big Ben · The Artist’s Hand
 
 [![A green pencil touches the centre of Big Ben’s clock face](films/Big-Ben-V4.jpg)](https://www.robertawere.com/films/#big-ben-v4)
 

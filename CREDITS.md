@@ -1,5 +1,11 @@
 # Credits and sources
 
+## Inside Michelangelo · Painting Odyssey — Episode 01
+
+[Watch in The Screening Room](https://www.robertawere.com/films/#inside-michelangelo) · [4K](https://github.com/robert-awere/video-film-sketch/releases/download/v1.9.0/Inside-Michelangelo-V3-4K.mp4) · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.9.0/Inside-Michelangelo-V3-720p.mp4) · [Director’s Notebook, credits and sources](films/Inside-Michelangelo-V3.md)
+
+Directed by Robert Awere for AWERE PICTURES. Michelangelo’s *The Creation of Adam* appears in a CC0 reproduction by Kolímprint. The 3 reverse angles are imagined paintings made with OpenAI image generation. Music and sound — *The First Breath*, created with OpenAI Sound. The studio signature draws on Eadweard Muybridge’s 1878 horse study.
+
 ## Big Ben · The Artist’s Hand
 
 [Watch in The Screening Room](https://www.robertawere.com/films/#big-ben-v4) · [Film notes and sources](films/Big-Ben-V4.md) · [4K](https://github.com/robert-awere/video-film-sketch/releases/download/v1.8.0/Big-Ben-V4-Credited-4K.mp4) · [720p](https://github.com/robert-awere/video-film-sketch/releases/download/v1.8.0/Big-Ben-V4-Credited-720p.mp4)

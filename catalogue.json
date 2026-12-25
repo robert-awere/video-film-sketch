@@ -1,6 +1,23 @@
 {
-  "edition": "v1.8.0",
+  "edition": "v1.9.0",
   "films": [
+    {
+      "title": "Inside Michelangelo · Painting Odyssey — Episode 01",
+      "method": "Fresco projection and 3 imagined reverse views",
+      "notes": "films/Inside-Michelangelo-V3.md",
+      "files": [
+        "Inside-Michelangelo-V3-4K.mp4",
+        "Inside-Michelangelo-V3-720p.mp4"
+      ],
+      "subtitles": [
+        "films/Inside-Michelangelo-V3.vtt",
+        "films/Inside-Michelangelo-V3.fr.vtt",
+        "films/Inside-Michelangelo-V3.nl.vtt"
+      ],
+      "playback_url": "https://www.robertawere.com/films/inside-michelangelo.mp4",
+      "poster_url": "https://www.robertawere.com/films/inside-michelangelo.jpg",
+      "release": "https://github.com/robert-awere/video-film-sketch/releases/tag/v1.9.0"
+    },
     {
       "title": "Big Ben · The Artist’s Hand",
       "method": "Graphite animation and filmed hand movements",
@@ -791,6 +808,58 @@
         "nld"
       ],
       "release_url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.8.0/Big-Ben-V4-Credited-720p.mp4"
+    },
+    {
+      "filename": "Inside-Michelangelo-V3-4K.mp4",
+      "bytes": 83539404,
+      "sha256": "22def87181c0e2bcd2e135b5fb9d105a5d3881a52b52f4d3f37ffbab11ba3bcf",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.9.0/Inside-Michelangelo-V3-4K.mp4",
+      "seconds": 55,
+      "width": 3840,
+      "height": 2160,
+      "fps": 24,
+      "frames": 1320,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "audio_tracks": [
+        "The First Breath · stereo"
+      ]
+    },
+    {
+      "filename": "Inside-Michelangelo-V3-720p.mp4",
+      "bytes": 22504145,
+      "sha256": "12875a36f229b46ccd07ce56bb2d8a4e9318fd33965c0ba1deb67819602d9370",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.9.0/Inside-Michelangelo-V3-720p.mp4",
+      "seconds": 55,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "frames": 1320,
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "audio_tracks": [
+        "The First Breath · stereo"
+      ]
+    },
+    {
+      "filename": "Inside-Michelangelo-V3.fr.vtt",
+      "bytes": 843,
+      "sha256": "154e4b19df8f8490b041095576b8156385919146334eef6453c65b913757c98c",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.9.0/Inside-Michelangelo-V3.fr.vtt"
+    },
+    {
+      "filename": "Inside-Michelangelo-V3.nl.vtt",
+      "bytes": 783,
+      "sha256": "e1165c814fb7cc6f5147082e71ad894a565f17c561e06dbe5364024a8eeb7233",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.9.0/Inside-Michelangelo-V3.nl.vtt"
+    },
+    {
+      "filename": "Inside-Michelangelo-V3.vtt",
+      "bytes": 737,
+      "sha256": "8bf283684f0c1bd36b5bef62e039067fab00ed0da3a9acca1109e10e264fc0c8",
+      "url": "https://github.com/robert-awere/video-film-sketch/releases/download/v1.9.0/Inside-Michelangelo-V3.vtt"
     }
   ],
   "supplements": [
